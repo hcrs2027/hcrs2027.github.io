@@ -1,352 +1,75 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-	<meta charset="utf-8">
-	<title>Accepted Papers - HCRS@WWW 2027</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-	<meta name="robots" content="index, follow" />
-	<meta name="description" content="Accepted papers for the 3rd Workshop on Human-Centered Recommender Systems (HCRS@WWW 2027), an accepted in-person half-day afternoon workshop at The Web Conference 2027 in Dublin, Ireland." />
-	<meta name="author" content="HCRS@WWW 2027" />
-	<meta property="og:title" content="Accepted Papers - HCRS@WWW 2027" />
-	<meta property="og:description" content="Accepted papers will be announced following paper notification for the 3rd Workshop on Human-Centered Recommender Systems at The Web Conference 2027." />
-	<meta property="og:type" content="website" />
-	<meta property="og:url" content="https://hcrs2027.github.io/papers.html" />
-	<meta property="og:image" content="https://hcrs2027.github.io/img/hero-beckett-bridge-dusk.jpg" />
-	<link rel="icon" href="favicon.ico" type="image/x-icon">
-	<!-- css -->
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link rel="stylesheet" media="print" onload="this.media='all'"
-		href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Open+Sans:wght@400;600;700&display=swap">
-	<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Open+Sans:wght@400;600;700&display=swap"></noscript>
-	<link href="css/bootstrap.min.css" rel="stylesheet" />
-	<link href="css/fancybox/jquery.fancybox.css" rel="stylesheet">
-	<link href="css/flexslider.css" rel="stylesheet" />
-	<link href="css/style.css" rel="stylesheet" />
-
-
-	<style>
-		.paper-list {
-			list-style: none;
-			padding-left: 0;
-			counter-reset: paper-counter;
-		}
-
-		.paper-item {
-			counter-increment: paper-counter;
-			background: #fafbfc;
-			border-left: 4px solid #2d4a6b;
-			border-radius: 4px;
-			padding: 18px 22px 18px 22px;
-			margin-bottom: 18px;
-			box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
-			transition: box-shadow 0.25s ease, transform 0.25s ease;
-			position: relative;
-		}
-
-		.paper-item:hover {
-			box-shadow: 0 4px 12px rgba(45, 74, 107, 0.15);
-			transform: translateY(-1px);
-		}
-
-		.paper-item::before {
-			content: counter(paper-counter);
-			position: absolute;
-			top: 18px;
-			left: -18px;
-			width: 36px;
-			height: 36px;
-			background: #2d4a6b;
-			color: #fff;
-			font-weight: 700;
-			border-radius: 50%;
-			display: flex;
-			align-items: center;
-			justify-content: center;
-			font-size: 14px;
-			box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
-		}
-
-		.paper-title {
-			color: #2d4a6b;
-			font-size: 17px;
-			font-weight: 600;
-			line-height: 1.45;
-			margin: 0 0 8px 0;
-		}
-
-		.paper-title a {
-			color: #2d4a6b;
-			text-decoration: none;
-		}
-
-		.paper-title a:hover {
-			color: #C6743B;
-			text-decoration: underline;
-		}
-
-		.paper-authors {
-			color: #555;
-			font-size: 14px;
-			line-height: 1.6;
-			margin-bottom: 8px;
-		}
-
-		.paper-links {
-			margin-top: 6px;
-		}
-
-		.paper-links a {
-			display: inline-block;
-			margin-right: 10px;
-			padding: 3px 10px;
-			background: #fff;
-			border: 1px solid #2d4a6b;
-			color: #2d4a6b;
-			border-radius: 3px;
-			font-size: 12px;
-			text-decoration: none;
-			transition: background 0.2s ease, color 0.2s ease;
-		}
-
-		.paper-links a:hover {
-			background: #2d4a6b;
-			color: #fff;
-		}
-
-		.section-header {
-			color: #2d4a6b;
-			font-weight: 700;
-			margin-top: 30px;
-			margin-bottom: 25px;
-			padding-bottom: 10px;
-			border-bottom: 2px solid #C6743B;
-			display: inline-block;
-		}
-
-		.session-meta {
-			color: #666;
-			font-size: 14px;
-			margin-bottom: 25px;
-		}
-
-		.papers-container {
-			padding-left: 25px;
-		}
-
-		.tag-oral {
-			display: inline-block;
-			background: #C6743B;
-			color: #fff;
-			font-size: 12px;
-			font-weight: 600;
-			padding: 2px 10px;
-			border-radius: 12px;
-			margin-left: 8px;
-			vertical-align: middle;
-		}
-
-		.tag-poster {
-			display: inline-block;
-			background: #5a8fb8;
-			color: #fff;
-			font-size: 12px;
-			font-weight: 600;
-			padding: 2px 10px;
-			border-radius: 12px;
-			margin-left: 8px;
-			vertical-align: middle;
-		}
-
-		.tag-best {
-			display: inline-block;
-			background: #f0ad00;
-			color: #4a3500;
-			font-size: 12px;
-			font-weight: 700;
-			padding: 2px 10px;
-			border-radius: 12px;
-			margin-left: 8px;
-			vertical-align: middle;
-		}
-
-		.paper-item.best-paper {
-			border-left-color: #f0ad00;
-			background: #fffdf5;
-		}
-
-		.paper-item.best-paper::before {
-			background: #f0ad00;
-			color: #4a3500;
-		}
-
-		.best-paper-comment {
-			margin-top: 12px;
-			padding: 12px 16px;
-			background: #fff8e6;
-			border: 1px solid #f3d98a;
-			border-radius: 4px;
-			color: #5c4a1a;
-			font-size: 13.5px;
-			line-height: 1.6;
-		}
-
-		.best-paper-comment strong {
-			color: #8a6d1a;
-		}
-	</style>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accepted Papers - HCRS@WebConf 2027</title>
+<meta name="robots" content="index, follow">
+<meta name="description" content="Accepted papers for HCRS@WebConf 2027 will be published following author notification on February 1, 2027.">
+<meta name="author" content="HCRS@WebConf 2027">
+<meta property="og:title" content="Accepted Papers - HCRS@WebConf 2027">
+<meta property="og:description" content="Accepted papers for HCRS@WebConf 2027 will be published following author notification on February 1, 2027.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hcrs2027.github.io/papers.html">
+<meta property="og:image" content="https://hcrs2027.github.io/img/hero-beckett-bridge-dusk-full.jpg">
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<link rel="preload" href="fonts/NotoSans-Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="themes/doors/doors.css">
+<noscript><style>.menu{display:none!important}.nav{display:flex!important;position:static;box-shadow:none;flex-wrap:wrap;flex-direction:row;gap:6px 18px;padding:0}.nav>a,.nav summary{border-bottom:0}</style></noscript>
 </head>
+<body class="" id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html" aria-label="HCRS@WebConf 2027, home"><svg class="glyph" viewBox="0 0 30 16" aria-hidden="true"><path fill="#c9202b" d="M0 16V5a4 4 0 0 1 8 0v11z"/><path fill="#f4b81a" d="M11 16V6a4 4 0 0 1 8 0v10z"/><path fill="#1b3f8f" d="M22 16V5a4 4 0 0 1 8 0v11z"/></svg>HCRS<span>@WebConf 2027</span></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></button>
+  <nav class="nav" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="cfp.html">CFP</a><a href="program.html">Program</a><a href="keynote.html">Keynote</a><a href="papers.html" aria-current="page">Accepted Papers</a><a href="committee.html">Committee</a>
+    <details class="prev"><summary>Previous <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></summary>
+      <div><a href="https://hcrec.github.io/" target="_blank" rel="noopener noreferrer"><span>2nd HCRS@WWW 2026</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a href="https://human-centeredrec.github.io/" target="_blank" rel="noopener noreferrer"><span>1st HCRS@WWW 2025</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+    </details>
+    <a class="nav-cta" href="https://openreview.net/group?id=ACM.org/TheWebConf/2027/Workshop/HCRS">Submit Paper <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+  </nav>
+</header>
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <div><svg class="minidoors" viewBox="0 0 30 16" aria-hidden="true"><path fill="#c9202b" d="M0 16V5a4 4 0 0 1 8 0v11z"/><path fill="#f4b81a" d="M11 16V6a4 4 0 0 1 8 0v10z"/><path fill="#1b3f8f" d="M22 16V5a4 4 0 0 1 8 0v11z"/></svg><h1>Accepted <span class="mark">Papers<svg class="scribble" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 8 C40 3 90 4 130 6 C160 7 182 5 198 3" pathLength="1" style="--d:1.2s" vector-effect="non-scaling-stroke"/></svg></span></h1><p class="deck">Research from the human‑centered recommendation community.</p></div>
+  </div>
+</section>
 
-<body>
-	<div id="wrapper">
-		<!-- start header -->
-		<header>
-			<div class="navbar navbar-default navbar-static-top">
-				<div class="container">
-					<div class="navbar-header">
-						<button type="button" class="navbar-toggle" data-toggle="collapse"
-							data-target=".navbar-collapse">
-							<span class="icon-bar"></span>
-							<span class="icon-bar"></span>
-							<span class="icon-bar"></span>
-						</button>
-						<a class="navbar-brand" href="index.html" style="color: #C6743B;">HCRS@WWW 2027</a>
-					</div>
-					<div class="navbar-collapse collapse ">
-						<ul class="nav navbar-nav">
-							<li><a href="index.html">Home</a></li>
-							<li><a href="cfp.html">CFP</a></li>
-							<li><a href="committee.html">Committee</a></li>
-							<li><a href="program.html">Program</a></li>
-							<li class="active"><a href="papers.html">Accepted Papers</a></li>
-							<li><a href="keynote.html">Keynote</a></li>
-							<li class="dropdown">
-								<a href="#" class="dropdown-toggle" data-toggle="dropdown">Previous <b
-										class="caret"></b></a>
-								<ul class="dropdown-menu">
-									<li><a href="https://hcrec.github.io/" target="_blank">2nd HCRS@WWW 2026</a></li>
-									<li><a href="https://human-centeredrec.github.io/" target="_blank">1st
-											HCRS@WWW 2025</a></li>
-								</ul>
-							</li>
-						</ul>
-					</div>
-				</div>
-			</div>
-		</header>
-		<!-- end header -->
-		<section id="featured">
-			<!-- Static Image Hero -->
-			<div id="hero-image" class="hero-container">
-				<img src="img/hero-beckett-bridge-dusk.jpg"
-					alt="Hero Image" />
-				<div class="hero-overlay">
-					<div class="hero-content">
-						<h1 class="hero-title">Accepted Papers</h1>
-					</div>
-				</div>
-			</div>
-			<!-- end hero image -->
-		</section>
-		<section id="content">
-			<div class="container">
-				<div class="row">
-					<div class="col-lg-12">
-
-						<!-- Intro -->
-						<div class="content-section" style="margin-top: 25px; margin-bottom: 30px;">
-							<p>
-								The 3rd Workshop on Human-Centered Recommender Systems
-								(<strong>HCRS@WWW 2027</strong>) has been accepted as an
-								<strong>in-person half-day afternoon</strong> workshop during
-								<strong>The Web Conference 2027</strong>
-								(May 10&ndash;14, 2027, Dublin, Ireland).
-							</p>
-							<p>
-								The list of accepted papers will be published on this page
-								following the paper acceptance notification (February 1, 2027).
-							</p>
-						</div>
-
-						<!-- Oral Presentations (placeholder; CSS counter list will render once <li> entries are added) -->
-						<div class="content-section" style="margin-bottom: 50px;">
-							<h2 class="section-header">Oral Presentations<span class="tag-oral">Oral</span></h2>
-							<p class="session-meta">To be announced.</p>
-
-							<div class="papers-container">
-								<ul class="paper-list">
-									<!-- Accepted oral papers will be listed here after notification. -->
-								</ul>
-							</div>
-						</div>
-
-						<!-- Poster Presentations (placeholder) -->
-						<div class="content-section" style="margin-bottom: 50px;">
-							<h2 class="section-header">Poster Presentations<span
-									class="tag-poster">Poster</span></h2>
-							<p class="session-meta">To be announced.</p>
-
-							<div class="papers-container">
-								<ul class="paper-list">
-									<!-- Accepted poster papers will be listed here after notification. -->
-								</ul>
-							</div>
-						</div>
-
-						<!-- Best Paper Note (placeholder) -->
-						<div class="content-section" style="margin-bottom: 40px;">
-							<div
-								style="background-color: #fff3cd; border-left: 4px solid #ffc107; padding: 15px 20px; border-radius: 4px;">
-								<strong style="color: #856404; font-size: 1.1em;">🏆 Best Paper Award:</strong>
-								<span style="color: #856404;"> A Best Paper Award will be
-									presented at the workshop.</span>
-							</div>
-						</div>
-
-					</div>
-				</div>
-			</div>
-		</section>
-		<footer>
-			<div id="sub-footer">
-				<div class="container">
-					<div class="row">
-						<div class="col-lg-6">
-							<div class="copyright">
-								<p style="margin: 0; padding: 20px 0 8px; font-size: 18px; color: #fff;">
-									HCRS@WWW 2027
-								</p>
-								<p style="margin: 0; padding: 0 0 20px; font-size: 15px; line-height: 1.6;">
-									Contact: <a href="mailto:hc.recsys@gmail.com" style="color: #FFCE85; text-decoration: underline; text-underline-offset: 3px;">hc.recsys@gmail.com</a>
-								</p>
-							</div>
-						</div>
-						<div class="col-lg-6">
-							<div style="text-align: right; padding: 20px 0;">
-								<p style="margin: 0; font-size: 18px; color: #fff;">
-									A venue for discussing problems of<br> human-centered recommender systems
-								</p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</footer>
-	</div>
-	<a href="#" class="scrollup"><i class="fa fa-angle-up active"></i></a>
-	<!-- javascript
-    ================================================== -->
-	<!-- Placed at the end of the document so the pages load faster -->
-	<script src="js/jquery.js"></script>
-	<script src="js/jquery.easing.1.3.js"></script>
-	<script src="js/bootstrap.min.js"></script>
-	<script src="js/jquery.fancybox.pack.js"></script>
-	<script src="js/jquery.fancybox-media.js"></script>
-	<script src="js/jquery.flexslider.js"></script>
-	<script src="js/animate.js"></script>
-	<script src="js/custom.js"></script>
+<div class="wrap doc single">
+  <div class="prose">
+    <dl class="pmeta"><div><dt>Notification</dt><dd>February 1, 2027</dd></div><div><dt>Submission deadline</dt><dd>January 4, 2027<span>AoE</span></dd></div></dl>
+    <p class="lead">The 3rd Workshop on Human-Centered Recommender Systems (HCRS@WebConf 2027) has been accepted as an in-person half-day afternoon workshop during <a href="https://www2027.thewebconf.org/">The Web Conference 2027</a> (May 10–14, 2027, Dublin, Ireland).</p>
+    <p>The list of accepted papers will be published on this page following the paper acceptance notification (February&nbsp;1,&nbsp;2027).</p>
+  </div>
+  <div class="split" style="margin-top:48px">
+    <section class="empty" aria-labelledby="oral"><h2 id="oral" class="h2" style="font-size:1.6rem">Oral Presentations</h2><p>To be announced following author notification on February&nbsp;1,&nbsp;2027.</p></section>
+    <section class="empty" aria-labelledby="poster"><h2 id="poster" class="h2" style="font-size:1.6rem">Poster Presentations</h2><p>To be announced following author notification on February&nbsp;1,&nbsp;2027.</p></section>
+  </div>
+  <div class="award">
+    <p><b>Best Paper Award.</b> A Best Paper Award will be presented at the workshop.</p>
+    <a class="link" href="cfp.html">Read Call for Papers <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="stripe" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="grid">
+      <div>
+        <a class="brand" href="index.html">HCRS<span>@WebConf 2027</span></a>
+        <p>A venue for discussing problems of human‑centered recommender systems.</p>
+        <p class="credit">Website by <a href="https://ch3nweilun.github.io/">Weilun Chen</a></p>
+      </div>
+      <div class="contact">
+        <h2>Contact &amp; Venue</h2>
+        <a class="mail" href="mailto:hc.recsys@gmail.com">hc.recsys@gmail.com</a>
+        <p>Accepted workshop at <a href="https://www2027.thewebconf.org/">The Web Conference 2027</a><br>May 10–14, 2027 · Dublin, Ireland</p>
+      </div>
+      <a class="totop" href="#top" aria-label="Back to top"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13.5V2.5M3 7.5l5-5 5 5"/></svg></a>
+    </div>
+  </div>
+</footer>
+<script src="themes/doors/doors.js" defer></script>
 </body>
-
 </html>

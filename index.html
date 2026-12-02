@@ -1,538 +1,179 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-	<meta charset="utf-8">
-	<title>HCRS@WWW 2027 - The 3rd Workshop on Human-Centered Recommender Systems</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-	<meta name="robots" content="index, follow" />
-	<meta name="description" content="The 3rd Workshop on Human-Centered Recommender Systems (HCRS@WWW 2027), an accepted in-person half-day afternoon workshop on May 10-11, 2027 (specific day TBA), at The Web Conference 2027 in Dublin, Ireland. Topics: agency, alignment, and long-term value." />
-	<meta name="author" content="HCRS@WWW 2027" />
-	<meta property="og:title" content="HCRS@WWW 2027 - The 3rd Workshop on Human-Centered Recommender Systems" />
-	<meta property="og:description" content="An in-person half-day afternoon workshop at The Web Conference 2027 in Dublin, Ireland, organized around agency, alignment, and long-term value in human-centered recommendation." />
-	<meta property="og:type" content="website" />
-	<meta property="og:url" content="https://hcrs2027.github.io/" />
-	<meta property="og:image" content="https://hcrs2027.github.io/img/hero-beckett-bridge-dusk-full.jpg" />
-	<link rel="icon" href="favicon.ico" type="image/x-icon">
-	<!-- css -->
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link rel="stylesheet" media="print" onload="this.media='all'"
-		href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Open+Sans:wght@400;600;700&display=swap">
-	<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Open+Sans:wght@400;600;700&display=swap"></noscript>
-	<link href="css/bootstrap.min.css" rel="stylesheet" />
-	<link href="css/fancybox/jquery.fancybox.css" rel="stylesheet">
-	<link href="css/flexslider.css" rel="stylesheet" />
-	<link href="css/style.css" rel="stylesheet" />
-
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HCRS@WebConf 2027 - The 3rd Workshop on Human-Centered Recommender Systems</title>
+<meta name="robots" content="index, follow">
+<meta name="description" content="The 3rd Workshop on Human-Centered Recommender Systems (HCRS@WebConf 2027), an accepted in-person half-day afternoon workshop on May 10-11, 2027 (specific day TBA), at The Web Conference 2027 in Dublin, Ireland. Topics: agency, alignment, and long-term value.">
+<meta name="author" content="HCRS@WebConf 2027">
+<meta property="og:title" content="HCRS@WebConf 2027 - The 3rd Workshop on Human-Centered Recommender Systems">
+<meta property="og:description" content="The 3rd Workshop on Human-Centered Recommender Systems (HCRS@WebConf 2027), an accepted in-person half-day afternoon workshop on May 10-11, 2027 (specific day TBA), at The Web Conference 2027 in Dublin, Ireland. Topics: agency, alignment, and long-term value.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hcrs2027.github.io/">
+<meta property="og:image" content="https://hcrs2027.github.io/img/hero-beckett-bridge-dusk-full.jpg">
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<link rel="preload" href="fonts/NotoSans-Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="themes/doors/doors.css">
+<noscript><style>.menu{display:none!important}.nav{display:flex!important;position:static;box-shadow:none;flex-wrap:wrap;flex-direction:row;gap:6px 18px;padding:0}.nav>a,.nav summary{border-bottom:0}</style></noscript>
 </head>
+<body class="home" id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html" aria-label="HCRS@WebConf 2027, home"><svg class="glyph" viewBox="0 0 30 16" aria-hidden="true"><path fill="#c9202b" d="M0 16V5a4 4 0 0 1 8 0v11z"/><path fill="#f4b81a" d="M11 16V6a4 4 0 0 1 8 0v10z"/><path fill="#1b3f8f" d="M22 16V5a4 4 0 0 1 8 0v11z"/></svg>HCRS<span>@WebConf 2027</span></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></button>
+  <nav class="nav" id="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="cfp.html">CFP</a><a href="program.html">Program</a><a href="keynote.html">Keynote</a><a href="papers.html">Accepted Papers</a><a href="committee.html">Committee</a>
+    <details class="prev"><summary>Previous <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></summary>
+      <div><a href="https://hcrec.github.io/" target="_blank" rel="noopener noreferrer"><span>2nd HCRS@WWW 2026</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a href="https://human-centeredrec.github.io/" target="_blank" rel="noopener noreferrer"><span>1st HCRS@WWW 2025</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+    </details>
+    <a class="nav-cta" href="https://openreview.net/group?id=ACM.org/TheWebConf/2027/Workshop/HCRS">Submit Paper <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+  </nav>
+</header>
 
-<body class="page-home">
-	<div id="wrapper">
-		<!-- start header -->
-		<header>
-			<div class="navbar navbar-default navbar-static-top">
-				<div class="container">
-					<div class="navbar-header">
-						<button type="button" class="navbar-toggle" data-toggle="collapse"
-							data-target=".navbar-collapse">
-							<span class="icon-bar"></span>
-							<span class="icon-bar"></span>
-							<span class="icon-bar"></span>
-						</button>
-						<a class="navbar-brand" href="index.html" style="color: #C6743B;">HCRS@WWW 2027</a>
-					</div>
-					<div class="navbar-collapse collapse ">
-						<ul class="nav navbar-nav">
-							<li class="active"><a href="index.html">Home</a></li>
-							<li><a href="cfp.html">CFP</a></li>
-							<li><a href="committee.html">Committee</a></li>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="copy">
+    <div class="title">
+      <h1 id="hero-title"><span class="vh">The 3rd Workshop on </span><svg class="hand" viewBox="-6 -14 854 196" aria-hidden="true"><path d="M6 176 C16 160 26 140 36 118 C46 138 58 158 70 172" pathLength="1" style="--d:.15s"/><path transform="translate(70 0)" d="M8 4 C6 36 9 70 6 100" pathLength="1" style="--d:0.55s"/><path transform="translate(70 0)" d="M56 0 C53 34 57 68 54 100" pathLength="1" style="--d:0.64s"/><path transform="translate(70 0)" d="M7 53 C24 49 40 51 56 47" pathLength="1" style="--d:0.72s"/><path transform="translate(139 2)" d="M6 52 C3 76 6 98 21 98 C33 98 38 80 39 52 C39 72 40 90 46 99" pathLength="1" style="--d:0.80s"/><path transform="translate(192 -1)" d="M6 52 C7 68 6 84 7 100" pathLength="1" style="--d:0.89s"/><path transform="translate(192 -1)" d="M7 68 C12 52 28 48 30 64 C31 76 30 88 31 100" pathLength="1" style="--d:0.97s"/><path transform="translate(192 -1)" d="M31 67 C38 50 56 48 57 66 C58 80 57 92 62 99" pathLength="1" style="--d:1.06s"/><path transform="translate(269 1)" d="M38 59 C28 46 6 54 6 78 C6 101 30 102 38 76" pathLength="1" style="--d:1.14s"/><path transform="translate(269 1)" d="M39 52 C38 72 39 92 46 99" pathLength="1" style="--d:1.23s"/><path transform="translate(324 3)" d="M6 52 C7 68 6 84 7 100" pathLength="1" style="--d:1.31s"/><path transform="translate(324 3)" d="M7 69 C14 50 36 46 37 66 C38 80 37 92 42 99" pathLength="1" style="--d:1.40s"/><path transform="translate(377 0)" d="M5 63 C13 60 24 61 33 57" pathLength="1" style="--d:1.48s"/><path transform="translate(422 -2)" d="M55 15 C41 -5 6 14 6 54 C6 97 38 108 57 86" pathLength="1" style="--d:1.57s"/><path transform="translate(491 1)" d="M8 77 C22 77 40 72 38 60 C36 46 8 48 7 77 C6 101 30 104 42 89" pathLength="1" style="--d:1.65s"/><path transform="translate(544 2)" d="M6 52 C7 68 6 84 7 100" pathLength="1" style="--d:1.74s"/><path transform="translate(544 2)" d="M7 69 C14 50 36 46 37 66 C38 80 37 92 42 99" pathLength="1" style="--d:1.82s"/><path transform="translate(597 -1)" d="M16 16 C15 50 13 84 18 94 C22 102 30 100 34 93" pathLength="1" style="--d:1.91s"/><path transform="translate(597 -1)" d="M2 54 C12 52 22 52 32 49" pathLength="1" style="--d:1.99s"/><path transform="translate(640 1)" d="M8 77 C22 77 40 72 38 60 C36 46 8 48 7 77 C6 101 30 104 42 89" pathLength="1" style="--d:2.08s"/><path transform="translate(693 3)" d="M6 52 C7 68 6 84 7 100" pathLength="1" style="--d:2.16s"/><path transform="translate(693 3)" d="M7 71 C12 57 22 50 32 55" pathLength="1" style="--d:2.25s"/><path transform="translate(734 0)" d="M8 77 C22 77 40 72 38 60 C36 46 8 48 7 77 C6 101 30 104 42 89" pathLength="1" style="--d:2.33s"/><path transform="translate(787 2)" d="M38 60 C28 46 6 54 6 78 C6 101 30 102 38 77" pathLength="1" style="--d:2.42s"/><path transform="translate(787 2)" d="M41 2 C38 36 38 80 44 99" pathLength="1" style="--d:2.50s"/></svg><span class="vh">Human-Centered </span><span class="set">Recommender<br>Systems</span></h1>
+      <span class="seal" aria-hidden="true"><svg viewBox="0 0 160 160" aria-hidden="true"><circle class="disc" cx="80" cy="80" r="77"/><circle class="rim" cx="80" cy="80" r="77" stroke-width="2.4"/><circle class="rim" cx="80" cy="80" r="49" stroke-width="1.1"/><path id="sealpath" d="M80 21a59 59 0 1 1-.01 0" fill="none"/><g class="spin"><text class="around"><textPath href="#sealpath" textLength="364" lengthAdjust="spacing">THIRD EDITION · DUBLIN · WEBCONF 2027 ·</textPath></text></g><text class="num" x="64" y="104" text-anchor="middle">3</text><text class="ord" x="81" y="80">rd</text></svg></span>
+    </div>
+    <p class="tagline">Agents recommend.<br><em>People decide.</em></p>
+    <div class="actions">
+      <a class="btn" href="https://openreview.net/group?id=ACM.org/TheWebConf/2027/Workshop/HCRS">Submit on OpenReview <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      <a class="link" href="cfp.html">Call for Papers</a>
+    </div>
+    <dl class="facts">
+      <div class="next"><dt>Papers due</dt><dd><b>January 4, 2027<svg class="ring" viewBox="0 0 300 120" preserveAspectRatio="none" aria-hidden="true"><path d="M150 8 C60 4 6 30 8 62 C10 98 80 114 160 112 C240 110 294 90 292 56 C290 22 220 2 120 12" pathLength="1" style="--d:2.3s;animation-duration:.7s" vector-effect="non-scaling-stroke"/></svg></b><span><abbr title="Anywhere on Earth">AoE</abbr><i data-count></i></span></dd></div>
+      <div><dt>Workshop</dt><dd>May 10 or 11, 2027<span>Day TBA · half-day, in person</span></dd></div>
+      <div><dt>Venue</dt><dd>Dublin, Ireland<span><a href="https://www2027.thewebconf.org/">The Web Conference 2027</a></span></dd></div>
+    </dl>
+  </div>
+  <nav class="street" aria-label="Research themes">
+    <a class="door" href="cfp.html#t-agency" aria-label="Agency: Human control over goals and delegation">
+      <svg class="fan" viewBox="0 0 200 100" aria-hidden="true"><path class="glass" d="M5 100A95 95 0 0 1 195 100Z"/><path class="bars" d="M100 100V9M100 100 33 33M100 100 167 33M100 100 14 64M100 100 186 64"/><path class="bars" d="M70 100a30 30 0 0 1 60 0"/></svg><span class="no" aria-hidden="true">1</span>
+      <span class="transom"></span>
+      <span class="frame"><span class="inside" aria-hidden="true"><b>Six topics</b><span class="kw"><span>Personal agents</span><span>Goal revision</span><span>Control of memory &amp; tools</span><span>Consent &amp; override</span><span>Joint interpretation</span><span>Platform choice</span></span></span>
+        <span class="leaf"><span class="panel"><span class="name">Agency</span><span class="sub">Human control over goals &amp; delegation</span></span><span class="rail"><span class="knob"></span></span><span class="panel low"><span class="slot"></span></span></span></span>
+      <span class="step"></span>
+    </a>
+    <a class="door" href="cfp.html#t-alignment" aria-label="Alignment: Systems aligned with human intentions and values">
+      <svg class="fan" viewBox="0 0 200 100" aria-hidden="true"><path class="glass" d="M5 100A95 95 0 0 1 195 100Z"/><path class="bars" d="M100 100V9M100 100 33 33M100 100 167 33M100 100 14 64M100 100 186 64"/><path class="bars" d="M70 100a30 30 0 0 1 60 0"/></svg><span class="no" aria-hidden="true">2</span>
+      <span class="transom"></span>
+      <span class="frame"><span class="inside" aria-hidden="true"><b>Seven topics</b><span class="kw"><span>Preference elicitation</span><span>Feedback &amp; rubrics</span><span>Verified harnesses</span><span>Memory provenance</span><span>Safe tool use</span><span>Reward hacking</span><span>Privacy, fairness &amp; audits</span></span></span>
+        <span class="leaf"><span class="panel"><span class="name">Alignment</span><span class="sub">Systems aligned with human intentions &amp; values</span></span><span class="rail"><span class="knob"></span></span><span class="panel low"><span class="slot"></span></span></span></span>
+      <span class="step"></span>
+    </a>
+    <a class="door" href="cfp.html#t-long-term-value" aria-label="Long-term Value: Benefits for people and ecosystems over time">
+      <svg class="fan" viewBox="0 0 200 100" aria-hidden="true"><path class="glass" d="M5 100A95 95 0 0 1 195 100Z"/><path class="bars" d="M100 100V9M100 100 33 33M100 100 167 33M100 100 14 64M100 100 186 64"/><path class="bars" d="M70 100a30 30 0 0 1 60 0"/></svg><span class="no" aria-hidden="true">3</span>
+      <span class="transom"></span>
+      <span class="frame"><span class="inside" aria-hidden="true"><b>Seven topics</b><span class="kw"><span>Long-horizon modeling</span><span>Well-being &amp; autonomy</span><span>Delayed feedback</span><span>Value for creators</span><span>Longitudinal evaluation</span><span>Red teaming</span><span>Manipulation &amp; harm</span></span></span>
+        <span class="leaf"><span class="panel"><span class="name">Long-term Value</span><span class="sub">Benefits for people &amp; ecosystems over time</span></span><span class="rail"><span class="knob"></span></span><span class="panel low"><span class="slot"></span></span></span></span>
+      <span class="step"></span>
+    </a>
+  </nav>
+</section>
 
-							<li><a href="program.html">Program</a></li>
-							<li><a href="papers.html">Accepted Papers</a></li>
-							<li><a href="keynote.html">Keynote</a></li>
-							<li class="dropdown">
-								<a href="#" class="dropdown-toggle" data-toggle="dropdown">Previous <b
-										class="caret"></b></a>
-								<ul class="dropdown-menu">
-									<li><a href="https://hcrec.github.io/" target="_blank">2nd HCRS@WWW 2026</a></li>
-									<li><a href="https://human-centeredrec.github.io/" target="_blank">1st
-											HCRS@WWW 2025</a></li>
-								</ul>
-							</li>
-						</ul>
-					</div>
-				</div>
-			</div>
-		</header>
-		<!-- end header -->
-		<section id="featured">
+<section class="band white" id="overview" aria-labelledby="about-title">
+  <div class="wrap">
+    <div class="head about-head"><div><h2 id="about-title">About the workshop</h2><ul class="disc" aria-label="Disciplines"><li>Recommender systems</li><li>Information retrieval</li><li>Human–computer interaction</li><li>Responsible AI</li><li>Social computing</li></ul></div>
+    <p class="statement">In the generative AI era, recommendation is becoming an ongoing relationship among people, agents, and platforms, foregrounding <em>whose goals are served, who retains oversight, and who bears the consequences.</em></p></div>
+    <div class="two">
+      <div>
+        <h3>Overview</h3>
+        <p>Recommender systems now shape what people know, choose, and experience. In the generative AI era, recommendation is becoming an ongoing relationship among people, agents, and platforms. User-facing agents can interpret goals, maintain memory, use tools, and act across multiple steps, while agentic workflows can revise, evaluate, and deploy recommendation models. These capabilities promise more adaptive support, but they may also shift control over how preferences are represented, decisions are executed, and systems evolve. Human-centered recommendation must therefore ask whose goals agents serve, how people can inspect and correct their behavior, and whether their effects remain beneficial over time. Organized around <strong>agency, alignment, and long-term value</strong>, the 3rd Workshop on Human-Centered Recommender Systems (HCRS@WebConf 2027) brings together recommender systems, information retrieval, human-computer interaction, responsible AI, and social computing to develop methods, evaluations, and safeguards that keep agent-mediated recommendation accountable to people.</p>
+      </div>
+      <div id="objectives">
+        <h3>Workshop Objectives</h3>
+        <p>This workshop encourages new theoretical frameworks, inter&shy;disciplinary approaches, and perspectives for human-centered recommender systems in the generative AI era. We advocate rigorous evaluation through user studies, simulation-based protocols, and off-policy metrics that move beyond engagement to capture satisfaction, trust, and long-term welfare. Participants will explore how large language models and autonomous agents can strengthen, rather than undermine, meaningful human control over recommendation. Rather than centering on agent architectures and system capabilities, the workshop foregrounds the human stakes of this transition: whose goals are served, who retains oversight, and who bears the conse&shy;quences.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-			<!-- Static Image Hero -->
-			<div id="hero-image" class="hero-container">
-				<img src="img/hero-beckett-bridge-dusk-full.jpg"
-					alt="Samuel Beckett Bridge, Dublin" />
-				<div class="hero-overlay">
-					<div class="hero-content">
-						<p class="hero-eyebrow">Accepted workshop at <a href="https://www2027.thewebconf.org/">The Web Conference 2027</a> &middot; Dublin, Ireland</p>
-						<h1 class="hero-title">The 3rd Workshop on<br>Human-Centered Recommender Systems</h1>
-						<ul class="hero-details" aria-label="Workshop details">
-							<li class="hero-detail">
-								<svg class="hero-detail__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg>
-								<span>May 10&ndash;11, 2027 (day TBA)</span>
-							</li>
-							<li class="hero-detail">
-								<svg class="hero-detail__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-								<span>Half-day afternoon</span>
-							</li>
-							<li class="hero-detail">
-								<svg class="hero-detail__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
-								<span>In person</span>
-							</li>
-						</ul>
-						<p class="hero-submission">Paper submission deadline: <strong>January 4, 2027 (AoE)</strong></p>
-						<a class="hero-cta" href="https://openreview.net/group?id=ACM.org/TheWebConf/2027/Workshop/HCRS">Submit on OpenReview</a>
-					</div>
-				</div>
-			</div>
-			<!-- end hero image -->
+<section class="band" id="important-dates" aria-labelledby="dates-title">
+  <div class="wrap">
+    <div class="head lone"><h2 id="dates-title">Important dates</h2></div>
+    <dl class="timeline">
+      <div class="now"><dt>Paper submission deadline</dt><dd><b>January 4, 2027<svg class="ring" viewBox="0 0 300 120" preserveAspectRatio="none" aria-hidden="true"><path d="M150 8 C60 4 6 30 8 62 C10 98 80 114 160 112 C240 110 294 90 292 56 C290 22 220 2 120 12" pathLength="1" style="--d:0.2s;animation-duration:.7s" vector-effect="non-scaling-stroke"/></svg></b><span>Anywhere on Earth (UTC−12)</span></dd></div>
+      <div><dt>Author notification</dt><dd>February 1, 2027<span>Single-blind review</span></dd></div>
+      <div><dt>Camera-ready</dt><dd>February 16, 2027<span>Companion Proceedings</span></dd></div>
+      <div><dt>Workshop day</dt><dd>May 10 or 11, 2027<span>Specific day TBA · Dublin</span></dd></div>
+    </dl>
+    <p class="tz">Timezone: Anywhere On Earth (UTC−12) for paper deadlines; session times will be announced in IST (Irish Standard Time, UTC+1).</p>
+    <p class="more-links"><a class="link" href="cfp.html#guidelines">Submission guidelines <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="link" href="program.html">Afternoon program <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+  </div>
+</section>
 
-		</section>
-		<section id="content">
-			<div class="container">
+<section class="band white" id="keynotes" aria-labelledby="kn-title">
+  <div class="wrap">
+    <div class="head"><h2 id="kn-title">Invited speakers</h2><div><p>Two 30-minute talks (including Q&amp;A) from academia and industry.</p><p style="margin-top:14px"><a class="link" href="keynote.html">Keynote Page <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p></div></div>
+    <div class="speakers">
+      <article class="speaker">
+        <a class="pic" href="https://staff.fnwi.uva.nl/m.derijke/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="themes/doors/img/keynote-maarten-de-rijke.jpg" alt="" width="514" height="640" loading="lazy" decoding="async"></a>
+        <div>
+          <span class="status tba">Keynote · Tentative</span>
+          <h3><a href="https://staff.fnwi.uva.nl/m.derijke/" target="_blank" rel="noopener noreferrer">Maarten de Rijke</a></h3>
+          <p class="affil">University of Amsterdam</p>
+          <p class="meta">30-min slot incl. Q&amp;A · Afternoon (IST, UTC+1)</p>
+          <p class="bio">Distinguished University Professor of Artificial Intelligence and Information Retrieval at the University of Amsterdam; Fellow of the ACM and member of the Royal Netherlands Academy of Arts and Sciences.</p>
+        </div>
+      </article>
+      <article class="speaker">
+        <a class="pic" href="https://yupenghou.com/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="themes/doors/img/keynote-yupeng-hou.jpg" alt="" width="640" height="640" loading="lazy" decoding="async"></a>
+        <div>
+          <span class="status ok">Keynote · Confirmed</span>
+          <h3><a href="https://yupenghou.com/" target="_blank" rel="noopener noreferrer">Yupeng Hou</a></h3>
+          <p class="affil">Google DeepMind</p>
+          <p class="meta">30-min slot incl. Q&amp;A · Afternoon (IST, UTC+1)</p>
+          <p class="bio">Research Scientist at Google DeepMind, focusing on generative recommendation and LLMs, with publications at ICML, KDD, and WWW.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 
-				<div class="row">
-					<div class="col-lg-12 home-layout">
-						<aside class="page-toc">
-							<nav class="page-toc__inner" aria-label="Page sections">
-								<button class="page-toc__toggle" type="button" aria-label="Page sections" aria-expanded="false" aria-controls="page-toc-links" hidden>
-									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>
-									<svg class="page-toc__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
-								</button>
-								<ul id="page-toc-links" class="page-toc__links">
-									<li><a href="#reviewers">Call for Reviewers</a></li>
-									<li><a href="#overview">Overview</a></li>
-									<li><a href="#important-dates">Important Dates</a></li>
-									<li><a href="#objectives">Workshop Objectives</a></li>
-									<li><a href="#call-for-papers">Call for Papers</a></li>
-									<li><a href="#submission">Submission Guidelines</a></li>
-									<li><a href="#program-highlights">Program Highlights</a></li>
-									<li><a href="#organizers">Organizing Committee</a></li>
-								</ul>
-							</nav>
-						</aside>
-						<div class="home-main">
-						<!-- Reviewer invitation -->
-						<aside id="reviewers" class="content-section reviewer-callout" aria-labelledby="reviewer-invitation-title">
-							<svg class="reviewer-callout__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 15l3 3 5-6"/></svg>
-							<div class="reviewer-callout__copy">
-								<h2 id="reviewer-invitation-title">Call for Reviewers</h2>
-								<p>Help shape HCRS@WWW 2027.</p>
-							</div>
-							<a class="reviewer-callout__cta" href="https://forms.gle/F37HzSX4QHWNZDPa6" target="_blank" rel="noopener noreferrer">Volunteer to Review <span aria-hidden="true">&nearr;</span></a>
-						</aside>
+<section class="band" id="organizers" aria-labelledby="org-title">
+  <div class="wrap">
+    <div class="head"><h2 id="org-title">Organizing team</h2><div><p>Researchers across academia and industry organizing HCRS@WebConf 2027.</p><p style="margin-top:14px"><a class="link" href="committee.html">Committee Directory <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p></div></div>
+    <ul class="people">
+      <li class="person"><a href="https://tangjiakai.github.io/" target="_blank" rel="noopener noreferrer"><img src="themes/doors/img/tjk.jpg" alt="" width="76" height="76" loading="lazy" decoding="async"><span><b>Jiakai Tang</b><span>Renmin University of China, China</span></span></a></li>
+      <li class="person"><a href="https://weixinchen.com/" target="_blank" rel="noopener noreferrer"><img src="themes/doors/img/weixinchen.jpg" alt="" width="76" height="76" loading="lazy" decoding="async"><span><b>Weixin Chen</b><span>Kuaishou, China</span></span></a></li>
+      <li class="person"><a href="https://unitdan.github.io/" target="_blank" rel="noopener noreferrer"><img src="themes/doors/img/yuanhaoliu.jpg" alt="" width="76" height="76" loading="lazy" decoding="async"><span><b>Yuanhao Liu</b><span>Institute of Computing Technology, CAS, China</span></span></a></li>
+      <li class="person"><a href="https://caoqi92.github.io/" target="_blank" rel="noopener noreferrer"><img src="themes/doors/img/cq2.jpg" alt="" width="76" height="76" loading="lazy" decoding="async"><span><b>Qi Cao</b><span>Institute of Computing Technology, CAS, China</span></span></a></li>
+      <li class="person"><a href="https://scholar.google.com/citations?user=kivnB4QAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><img src="themes/doors/img/lsc.jpg" alt="" width="76" height="76" loading="lazy" decoding="async"><span><b>Shuchang Liu</b><span>Kuaishou, China</span></span></a></li>
+      <li class="person"><a href="https://scholar.google.com/citations?user=VYEL_GQAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><img src="themes/doors/img/tunlu.jpg" alt="" width="76" height="76" loading="lazy" decoding="async"><span><b>Tun Lu</b><span>Fudan University, China</span></span></a></li>
+      <li class="person"><a href="https://scholar.google.com/citations?user=fPcIPt0AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><img src="themes/doors/img/renzhaochun.jpg" alt="" width="76" height="76" loading="lazy" decoding="async"><span><b>Zhaochun Ren</b><span>Leiden University, Netherlands</span></span></a></li>
+      <li class="person"><a href="https://scholar.google.com/citations?user=1kIvpVQAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><img src="themes/doors/img/chenli.jpg" alt="" width="76" height="76" loading="lazy" decoding="async"><span><b>Li Chen</b><span>Hong Kong Baptist University, Hong Kong, China</span></span></a></li>
+      <li class="person"><a href="https://ofey.me/" target="_blank" rel="noopener noreferrer"><img src="themes/doors/img/ofey.jpg" alt="" width="76" height="76" loading="lazy" decoding="async"><span><b>Fei Sun</b><span>University of Chinese Academy of Sciences, China</span></span></a></li>
+    </ul>
+  </div>
+</section>
 
-						<!-- Overview -->
-						<div id="overview" class="content-section" style="margin-bottom: 40px;">
-							<p>
-								Recommender systems now shape what people know, choose, and
-								experience. In the generative AI era, recommendation is becoming
-								an ongoing relationship among people, agents, and platforms.
-								User-facing agents can interpret goals, maintain memory, use
-								tools, and act across multiple steps, while agentic workflows can
-								revise, evaluate, and deploy recommendation models. These
-								capabilities promise more adaptive support, but they may also
-								shift control over how preferences are represented, decisions are
-								executed, and systems evolve. Human-centered recommendation must
-								therefore ask whose goals agents serve, how people can inspect and
-								correct their behavior, and whether their effects remain beneficial
-								over time. Organized around <strong>agency, alignment, and
-								long-term value</strong>, the 3rd Workshop on Human-Centered
-								Recommender Systems (HCRS@WWW 2027) brings together recommender
-								systems, information retrieval, human-computer interaction,
-								responsible AI, and social computing to develop methods,
-								evaluations, and safeguards that keep agent-mediated
-								recommendation accountable to people.
-							</p>
-						</div>
-
-						<!-- Important Dates -->
-						<div id="important-dates" class="content-section" style="margin-bottom: 40px;">
-							<h2>Important Dates</h2>
-							<ul class="dates-list">
-								<li class="dates-list__item">
-									<span class="dates-list__icon">&middot;</span>
-									<span class="dates-list__label">Paper submission deadline</span>
-									<span class="dates-list__value">January 4, 2027</span>
-								</li>
-								<li class="dates-list__item">
-									<span class="dates-list__icon">&middot;</span>
-									<span class="dates-list__label">Author notification</span>
-									<span class="dates-list__value">February 1, 2027</span>
-								</li>
-								<li class="dates-list__item">
-									<span class="dates-list__icon">&middot;</span>
-									<span class="dates-list__label">Camera-ready</span>
-									<span class="dates-list__value">February 16, 2027</span>
-								</li>
-								<li class="dates-list__item dates-list__item--star">
-									<span class="dates-list__icon">&#9733;</span>
-									<span class="dates-list__label">Workshop day</span>
-									<span class="dates-list__value">May 10&ndash;11, 2027 (specific day TBA)</span>
-								</li>
-							</ul>
-							<p class="dates-note">
-								<em>Timezone: Anywhere On Earth (UTC&minus;12) for paper deadlines; session times will be announced in IST (Irish Standard Time, UTC+1).</em>
-							</p>
-						</div>
-
-						<!-- Workshop Objectives -->
-						<div id="objectives" class="content-section" style="margin-bottom: 40px;">
-							<h2>Workshop Objectives</h2>
-							<p>
-								This workshop encourages new theoretical frameworks,
-								interdisciplinary approaches, and perspectives for human-centered
-								recommender systems in the generative AI era. We advocate rigorous
-								evaluation through user studies, simulation-based protocols, and
-								off-policy metrics that move beyond engagement to capture
-								satisfaction, trust, and long-term welfare. Participants will
-								explore how large language models and autonomous agents can
-								strengthen, rather than undermine, meaningful human control over
-								recommendation. Rather than centering on agent architectures and
-								system capabilities, the workshop foregrounds the human stakes of
-								this transition: whose goals are served, who retains oversight, and
-								who bears the consequences.
-							</p>
-						</div>
-
-						<!-- Call for Papers -->
-						<div id="call-for-papers" class="content-section" style="margin-bottom: 40px;">
-							<h2>Call for Papers</h2>
-							<p>
-								The workshop is organized around <strong>three thematic
-								pillars</strong> that address the human stakes of
-								agent-mediated recommendation:
-							</p>
-
-							<ul>
-								<li>
-									<strong>Agency: Human control over goals and delegation.</strong>
-									Extending human capabilities while preserving meaningful
-									control over preference representation, memory, tools,
-									permissions, and consequential actions. Topics include:
-									<ul style="line-height: 1.7;">
-										<li>Personal agents for discovery and decision support.</li>
-										<li>Goal expression, revision, and mixed-initiative interaction.</li>
-										<li>User control of memory, tools, data, and permissions.</li>
-										<li>Consent, contestability, correction, and human override.</li>
-										<li>Recommendations interpreted jointly by people and agents.</li>
-										<li>Platform access, competition, and user choice.</li>
-									</ul>
-								</li>
-								<li>
-									<strong>Alignment: Systems aligned with human intentions and values.</strong>
-									Keeping user-facing agents and self-evolving recommendation
-									systems responsive to human intentions through feedback,
-									verification, and accountable oversight. Topics include:
-									<ul style="line-height: 1.7;">
-										<li>Preference elicitation under ambiguity, conflict, and drift.</li>
-										<li>Human and agent feedback, rubrics, and reward models.</li>
-										<li>Verified agent harnesses for recommender-system development and deployment.</li>
-										<li>Provenance, revision, deletion, and contamination of user and agent memory.</li>
-										<li>Safe tool use, reflection, coordination, and self-improvement in recommendation pipelines.</li>
-										<li>Reward hacking, capability drift, and failed exploration in adaptive recommender systems.</li>
-										<li>Reproducibility, privacy, fairness, and accountable audits of recommender systems.</li>
-									</ul>
-								</li>
-								<li>
-									<strong>Long-term Value: Benefits for people and ecosystems over time.</strong>
-									Moving beyond one-step relevance and short-term engagement
-									to assess cumulative effects on users, creators, communities,
-									and platforms. Topics include:
-									<ul style="line-height: 1.7;">
-										<li>Long-horizon user modeling and preference formation.</li>
-										<li>Satisfaction, learning, well-being, and autonomy.</li>
-										<li>Continual adaptation and delayed feedback.</li>
-										<li>Value for users, creators, and communities.</li>
-										<li>Simulation-based and longitudinal evaluation.</li>
-										<li>Process evaluation, attribution, and red teaming.</li>
-										<li>Manipulation, dependency, filter bubbles, and harm.</li>
-									</ul>
-								</li>
-							</ul>
-
-							<p>
-								For detailed submission guidelines, visit the
-								<a href="cfp.html" style="text-decoration: underline;">Call for Papers page</a>.
-							</p>
-
-							<div
-								style="background-color: #fff3cd; border-left: 4px solid #ffc107; padding: 15px 20px; margin-top: 25px; border-radius: 4px;">
-								<strong style="color: #856404; font-size: 1.1em;">🏆 Best Paper Award:</strong>
-								<span style="color: #856404;"> A Best Paper Award
-									will be presented at the workshop to the selected
-									accepted paper.</span>
-							</div>
-						</div>
-
-						<!-- Submission Guidelines -->
-						<div id="submission" class="content-section" style="margin-bottom: 40px;">
-							<h2>Submission Guidelines</h2>
-							<p>
-								All submitted papers must be formatted as a single PDF document
-								according to the <strong>ACM Web Conference 2027 template</strong>.
-							</p>
-							<ul>
-								<li><strong>Length:</strong> 4&ndash;8 pages, with unlimited pages allowed for references</li>
-								<li><strong>Review Policy:</strong> Single-blind review</li>
-								<li><strong>Evaluation Criteria:</strong> Relevance to the workshop, originality, soundness, clarity, and potential value to the human-centered recommendation community</li>
-								<li><strong>Best Paper Award:</strong> Will be presented at the workshop</li>
-							</ul>
-							<p>
-								<strong>Submission Portal:</strong> Please submit your paper through
-								<a href="https://openreview.net/group?id=ACM.org/TheWebConf/2027/Workshop/HCRS" style="text-decoration: underline;">HCRS 2027 on OpenReview</a>.
-							</p>
-						</div>
-
-						<!-- Program Highlights -->
-						<div id="program-highlights" class="content-section" style="margin-bottom: 40px;">
-							<h2>Program Highlights</h2>
-							<p>
-								The workshop is planned as an <strong>in-person half-day
-								afternoon</strong> session featuring:
-							</p>
-							<ul>
-								<li>
-									<strong>Keynote Talks:</strong> Two 30-minute <a href="keynote.html" style="text-decoration: underline;">keynote talks</a>
-									(including Q&amp;A) delivered by invited speakers from
-									academia and industry, providing insights into the
-									latest advancements and future directions.
-								</li>
-								<li>
-									<strong>Paper Sessions:</strong> Two oral presentation
-									sessions showcasing accepted research on agency, alignment,
-									and long-term value.
-								</li>
-								<li>
-									<strong>Poster Session:</strong> A dedicated poster session
-									for accepted poster papers.
-								</li>
-								<li>
-									<strong>Best Paper Award &amp; Closing Remarks:</strong>
-									The workshop closes with the Best Paper Award and
-									closing remarks.
-								</li>
-							</ul>
-							<p style="color: #888; font-size: 14px; margin-top: 15px;">
-								See the <a href="program.html" style="text-decoration: underline;">Program</a>
-								page for the tentative afternoon schedule.
-							</p>
-						</div>
-
-						<!-- Organizing Committee -->
-						<div id="organizers" class="content-section" style="margin-bottom: 40px;">
-							<h2>Organizing Committee</h2>
-
-							<style>
-								.committee-member {
-									text-align: center;
-									margin-bottom: 40px;
-									padding: 0 15px;
-								}
-
-								.committee-member a {
-									text-decoration: none;
-									display: block;
-									transition: transform 0.3s ease;
-								}
-
-								.committee-member a:hover {
-									transform: translateY(-5px);
-								}
-
-								.committee-photo {
-									width: 200px !important;
-									height: 200px !important;
-									min-width: 200px;
-									min-height: 200px;
-									max-width: 200px;
-									max-height: 200px;
-									border-radius: 50%;
-									object-fit: cover;
-									object-position: center;
-									margin: 0 auto 15px;
-									display: block;
-									border: 3px solid #2d4a6b;
-									box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-									transition: box-shadow 0.3s ease;
-								}
-
-								.committee-member a:hover .committee-photo {
-									box-shadow: 0 6px 12px rgba(45, 74, 107, 0.3);
-								}
-
-								.committee-name {
-									color: #2d4a6b;
-									font-size: 18px;
-									font-weight: 600;
-									margin-bottom: 8px;
-									line-height: 1.4;
-								}
-
-								.committee-affiliation {
-									color: #666;
-									font-size: 14px;
-									line-height: 1.5;
-								}
-							</style>
-
-							<!-- Row 1: 3 members -->
-							<div class="row" style="margin-bottom: 10px;">
-								<div class="col-md-4">
-									<div class="committee-member">
-										<a href="https://tangjiakai.github.io/" target="_blank">
-											<img src="tjk.png" alt="Jiakai Tang" class="committee-photo" onerror="this.src='img/avatar.png'">
-											<div class="committee-name">Jiakai Tang</div>
-											<div class="committee-affiliation">Renmin University of China, China</div>
-										</a>
-									</div>
-								</div>
-							<div class="col-md-4">
-								<div class="committee-member">
-									<a href="https://weixinchen.com/" target="_blank">
-										<img src="weixinchen.jpg" alt="Weixin Chen" class="committee-photo" onerror="this.src='img/avatar.png'">
-										<div class="committee-name">Weixin Chen</div>
-										<div class="committee-affiliation">Kuaishou, China</div>
-									</a>
-								</div>
-							</div>
-							<div class="col-md-4">
-								<div class="committee-member">
-									<a href="https://unitdan.github.io/" target="_blank">
-										<img src="yuanhaoliu.jpg" alt="Yuanhao Liu" class="committee-photo" onerror="this.src='img/avatar.png'">
-										<div class="committee-name">Yuanhao Liu</div>
-										<div class="committee-affiliation">Institute of Computing Technology, CAS, China</div>
-									</a>
-								</div>
-							</div>
-							</div>
-
-							<!-- Row 2: 3 members -->
-							<div class="row" style="margin-bottom: 10px;">
-								<div class="col-md-4">
-									<div class="committee-member">
-										<a href="https://caoqi92.github.io/" target="_blank">
-											<img src="cq2.png" alt="Qi Cao" class="committee-photo" onerror="this.src='img/avatar.png'">
-											<div class="committee-name">Qi Cao</div>
-											<div class="committee-affiliation">Institute of Computing Technology, CAS, China</div>
-										</a>
-									</div>
-								</div>
-								<div class="col-md-4">
-									<div class="committee-member">
-										<a href="https://scholar.google.com/citations?user=kivnB4QAAAAJ&amp;hl=en" target="_blank">
-											<img src="lsc.jpg" alt="Shuchang Liu" class="committee-photo" onerror="this.src='img/avatar.png'">
-											<div class="committee-name">Shuchang Liu</div>
-											<div class="committee-affiliation">Kuaishou, China</div>
-										</a>
-									</div>
-								</div>
-							<div class="col-md-4">
-								<div class="committee-member">
-									<a href="https://scholar.google.com/citations?user=VYEL_GQAAAAJ&amp;hl=en" target="_blank">
-										<img src="tunlu.jpg" alt="Tun Lu" class="committee-photo" onerror="this.src='img/avatar.png'">
-										<div class="committee-name">Tun Lu</div>
-										<div class="committee-affiliation">Fudan University, China</div>
-									</a>
-								</div>
-							</div>
-							</div>
-
-						<!-- Row 3: 3 members -->
-						<div class="row">
-							<div class="col-md-4">
-								<div class="committee-member">
-									<a href="https://scholar.google.com/citations?user=fPcIPt0AAAAJ&amp;hl=en" target="_blank">
-										<img src="renzhaochun.png" alt="Zhaochun Ren" class="committee-photo" onerror="this.src='img/avatar.png'">
-										<div class="committee-name">Zhaochun Ren</div>
-										<div class="committee-affiliation">Leiden University, Netherlands</div>
-									</a>
-								</div>
-							</div>
-							<div class="col-md-4">
-								<div class="committee-member">
-									<a href="https://scholar.google.com/citations?user=1kIvpVQAAAAJ&amp;hl=en" target="_blank">
-										<img src="chenli.jpeg" alt="Li Chen" class="committee-photo" onerror="this.src='img/avatar.png'">
-										<div class="committee-name">Li Chen</div>
-										<div class="committee-affiliation">Hong Kong Baptist University, Hong Kong, China</div>
-									</a>
-								</div>
-							</div>
-							<div class="col-md-4">
-								<div class="committee-member">
-									<a href="https://ofey.me/" target="_blank">
-										<img src="ofey.jpg" alt="Fei Sun" class="committee-photo" onerror="this.src='img/avatar.png'">
-										<div class="committee-name">Fei Sun</div>
-										<div class="committee-affiliation">University of Chinese Academy of Sciences, China</div>
-									</a>
-								</div>
-							</div>
-						</div>
-
-						</div>
-
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
-		<footer>
-			<div id="sub-footer">
-				<div class="container">
-			<div class=" row">
-					<div class="col-lg-6">
-						<div class="copyright">
-							<p style="margin: 0; padding: 20px 0 8px; font-size: 18px; color: #fff;">
-								HCRS@WWW 2027
-							</p>
-							<p style="margin: 0; padding: 0 0 20px; font-size: 15px; line-height: 1.6;">
-								Contact: <a href="mailto:hc.recsys@gmail.com" style="color: #FFCE85; text-decoration: underline; text-underline-offset: 3px;">hc.recsys@gmail.com</a>
-							</p>
-						</div>
-					</div>
-					<div class="col-lg-6">
-						<div style="text-align: right; padding: 20px 0;">
-							<p style="margin: 0; font-size: 18px; color: #fff;">
-								A venue for discussing problems of<br> human-centered recommender systems
-							</p>
-						</div>
-					</div>
-				</div>
-			<div class="row">
-				<div class="col-lg-12">
-						<p style="margin: 0; padding: 0 0 15px 0; font-size: 12px; color: rgba(255,255,255,0.7); text-align: center;">
-							Website by <a href="https://ch3nweilun.github.io/" style="color: rgba(255,255,255,0.85); text-decoration: underline;">Weilun Chen</a>
-						</p>
-				</div>
-			</div>
-			</div>
-	</div>
-	</footer>
-	</div>
-	<a href="#" class="scrollup"><i class="fa fa-angle-up active"></i></a>
-	<!-- javascript
-    ================================================== -->
-	<!-- Placed at the end of the document so the pages load faster -->
-	<script src="js/jquery.js"></script>
-	<script src="js/jquery.easing.1.3.js"></script>
-	<script src="js/bootstrap.min.js"></script>
-	<script src="js/jquery.fancybox.pack.js"></script>
-	<script src="js/jquery.fancybox-media.js"></script>
-	<script src="js/jquery.flexslider.js"></script>
-	<script src="js/animate.js"></script>
-	<script src="js/custom.js"></script>
-	<script src="js/home-navigation.js"></script>
+<section class="call" id="reviewers" aria-labelledby="rev-title">
+  <div class="wrap">
+    <div><h2 id="rev-title">Call for Reviewers</h2><p>Help shape HCRS@WebConf 2027 by contributing to the program review process.</p></div>
+    <a class="btn" href="https://forms.gle/F37HzSX4QHWNZDPa6" target="_blank" rel="noopener noreferrer">Volunteer to Review <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="stripe" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="grid">
+      <div>
+        <a class="brand" href="index.html">HCRS<span>@WebConf 2027</span></a>
+        <p>A venue for discussing problems of human‑centered recommender systems.</p>
+        <p class="credit">Website by <a href="https://ch3nweilun.github.io/">Weilun Chen</a></p>
+      </div>
+      <div class="contact">
+        <h2>Contact &amp; Venue</h2>
+        <a class="mail" href="mailto:hc.recsys@gmail.com">hc.recsys@gmail.com</a>
+        <p>Accepted workshop at <a href="https://www2027.thewebconf.org/">The Web Conference 2027</a><br>May 10–14, 2027 · Dublin, Ireland</p>
+      </div>
+      <a class="totop" href="#top" aria-label="Back to top"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13.5V2.5M3 7.5l5-5 5 5"/></svg></a>
+    </div>
+  </div>
+</footer>
+<script src="themes/doors/doors.js" defer></script>
 </body>
-
 </html>
