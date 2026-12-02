@@ -2,7 +2,7 @@
 
 Run: python3 _scripts/doors/build.py, then python3 _scripts/apply_theme.py
 """
-import os, sys
+import hashlib, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from glyphs import hand_svg
 
@@ -10,6 +10,12 @@ from glyphs import hand_svg
 # because _scripts/apply_theme.py copies them to the root when "doors" is the active theme.
 OUT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'themes', 'doors'))
 A = 'themes/doors/'
+
+
+def ver(name):
+    """Short content hash, appended to asset URLs so browsers fetch the new file after each change."""
+    with open(os.path.join(OUT, name), 'rb') as f:
+        return hashlib.sha256(f.read()).hexdigest()[:8]
 OR = 'https://openreview.net/group?id=ACM.org/TheWebConf/2027/Workshop/HCRS'
 FORM = 'https://forms.gle/F37HzSX4QHWNZDPa6'
 WWW = 'https://www2027.thewebconf.org/'
@@ -45,7 +51,7 @@ def head(title, desc, current, body_class=''):
 <meta property="og:image" content="https://hcrs2027.github.io/img/hero-beckett-bridge-dusk-full.jpg">
 <link rel="icon" href="favicon.ico" type="image/x-icon">
 <link rel="preload" href="fonts/NotoSans-Bold.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="{A}doors.css">
+<link rel="stylesheet" href="{A}doors.css?v={ver('doors.css')}">
 <noscript><style>.menu{{display:none!important}}.nav{{display:flex!important;position:static;box-shadow:none;flex-wrap:wrap;flex-direction:row;gap:6px 18px;padding:0}}.nav>a,.nav summary{{border-bottom:0}}</style></noscript>
 </head>
 <body class="{body_class}" id="top">
@@ -81,7 +87,7 @@ FOOT = f'''<footer class="foot">
     </div>
   </div>
 </footer>
-<script src="{A}doors.js" defer></script>
+<script src="{A}doors.js?v={ver('doors.js')}" defer></script>
 </body>
 </html>
 '''

@@ -90,7 +90,7 @@ p,li,dd,.lead{text-wrap:pretty}
 .title h1{font-weight:700;font-size:var(--fs);line-height:.9;letter-spacing:-.04em}
 .hand{display:block;height:1.12em;margin:0 0 -.2em .08em;fill:none;stroke:var(--pen);stroke-width:10;stroke-linecap:round;stroke-linejoin:round;transform:rotate(-2.2deg);transform-origin:0 100%;overflow:visible}
 .set{display:block}
-.seal{appearance:none;background:none;border:0;padding:0;cursor:pointer;border-radius:50%;position:absolute;right:calc(var(--fs)*-.5);top:calc(var(--fs)*-.42);width:calc(var(--fs)*1.2);min-width:80px;color:var(--red);animation:stamp .55s cubic-bezier(.2,1.5,.35,1) 2.75s backwards}
+.seal{-webkit-appearance:none;appearance:none;background:none;border:0;padding:0;cursor:pointer;border-radius:50%;position:absolute;right:calc(var(--fs)*-.5);top:calc(var(--fs)*-.42);width:calc(var(--fs)*1.2);min-width:80px;color:var(--red);animation:stamp .55s cubic-bezier(.2,1.5,.35,1) 2.75s backwards}
 .seal svg{display:block;width:100%;height:auto;overflow:visible;transform:rotate(14deg);transition:transform .5s cubic-bezier(.2,1.6,.3,1)}
 .seal:hover svg{transform:rotate(-6deg) scale(1.08)}
 /* easter egg: the seal flips like a coin and a note explains the doors */
@@ -131,14 +131,14 @@ p,li,dd,.lead{text-wrap:pretty}
 /* tall, narrow windows: the hero hugs its content instead of filling the height */
 /* ---------- doors ---------- */
 .street{justify-self:end;width:min(100%,calc((100vh - 190px) * 1.21),1000px);display:grid;grid-template-columns:repeat(3,1fr);column-gap:9%;align-items:end}
-.door{--c:var(--red);--t:#fff;position:relative;container-type:inline-size;display:flex;flex-direction:column;aspect-ratio:1/2.62;perspective:1400px;filter:drop-shadow(0 1px 1px rgba(16,18,22,.08)) drop-shadow(0 14px 22px rgba(16,18,22,.07))}
+.door{--c:var(--red);--t:#fff;position:relative;container-type:inline-size;display:flex;flex-direction:column;aspect-ratio:1/2.62;filter:drop-shadow(0 1px 1px rgba(16,18,22,.08)) drop-shadow(0 14px 22px rgba(16,18,22,.07))}
 .door:nth-child(2){--c:var(--yellow);--t:var(--ink);aspect-ratio:1/2.44}
 .door:nth-child(3){--c:var(--blue)}
 .fan{display:block;width:107%;height:auto;flex:none;margin:0 -3.5% -1px}
 .fan .glass{fill:var(--glass);stroke:#fff;stroke-width:9;stroke-linejoin:round}
 .fan .bars{fill:none;stroke:#fff;stroke-width:2.6;vector-effect:non-scaling-stroke}
 .transom{flex:none;height:clamp(7px,.85vw,12px);margin:0 -3.5%;background:#fff;box-shadow:0 1px 0 rgba(16,18,22,.16),0 3px 6px rgba(16,18,22,.06);position:relative;z-index:3}
-.frame{flex:1;position:relative;display:flex;background:#fff;border:solid #fff;border-width:0 clamp(5px,.55vw,9px)}
+.frame{flex:1;position:relative;display:flex;perspective:900px;perspective-origin:50% 45%;background:#fff;border:solid #fff;border-width:0 clamp(5px,.55vw,9px)}
 .step{flex:none;height:clamp(8px,1vw,14px);margin:0 -5.5%;background:#fff;box-shadow:0 1px 0 rgba(16,18,22,.14);position:relative;z-index:1}
 .inside{position:absolute;inset:0;overflow:hidden;color:var(--soft);padding:14px 10px 14px 27%;font-size:clamp(.66rem,6.2cqw,.8rem);line-height:1.3;display:flex;flex-direction:column;justify-content:center;gap:10px}
 .inside .kw{display:flex;flex-direction:column;gap:.55em;color:var(--ink)}
@@ -147,14 +147,20 @@ p,li,dd,.lead{text-wrap:pretty}
 .inside b{font:italic 400 1.1em/1.1 var(--serif);color:var(--c)}
 .door:nth-child(2) .inside b{color:#7a5a10}
 
-.leaf{position:relative;flex:1;background:var(--c);color:var(--t);transform-origin:0 50%;transition:transform .8s cubic-bezier(.2,.8,.2,1),box-shadow .8s;display:flex;flex-direction:column;padding:9% 9% 7%}
-.door:hover .leaf,.door:focus-visible .leaf{transform:rotateY(-76deg);box-shadow:-10px 0 18px rgba(0,0,0,.12)}
+.leaf{position:relative;flex:1;background:var(--c);color:var(--t);transform-origin:0 50%;transition:transform .9s cubic-bezier(.3,.7,.2,1);display:flex;flex-direction:column;padding:9% 9% 7%}
+.door:hover .leaf,.door:focus-visible .leaf{transform:rotateY(82deg)}
+/* the leaf swings inward on its left hinge; shade deepens as it turns from the light */
+.leaf::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.06),rgba(0,0,0,.32));opacity:0;transition:opacity .8s}
+.door:hover .leaf::after,.door:focus-visible .leaf::after{opacity:1}
 .panel{flex:1;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--c) 62%,#000),inset 0 0 0 6px var(--c),inset 0 0 0 7.5px color-mix(in srgb,var(--c) 72%,#fff);display:flex;flex-direction:column;justify-content:flex-end;padding:11% 10%}
 .panel.low{flex:.58;justify-content:flex-start;align-items:center}
 .rail{flex:none;height:clamp(22px,2.6vw,38px);display:grid;place-items:center end;padding-right:9%}
 .name{font-weight:700;font-size:clamp(.66rem,10.6cqw,1.7rem);line-height:1.04;letter-spacing:-.03em}
 .sub{font-size:clamp(.68rem,6.4cqw,.8rem);line-height:1.35;margin-top:8px}
 @container (max-width:175px){.sub{display:none}}
+
+@container (max-width:175px){.inside{gap:6px;padding-top:8px;padding-bottom:8px;line-height:1.22}.inside .kw{gap:.35em}}
+@container (max-width:140px){.inside .kw{display:none}.inside b{font-size:1.25em}}
 @container (max-width:120px){.name{font-size:.78rem;hyphens:manual;letter-spacing:-.02em}}
 .no{position:absolute;left:50%;top:calc(53.5cqw - 12cqw);transform:translateX(-50%);z-index:4;font:700 clamp(.62rem,7cqw,.85rem)/1 var(--sans);width:clamp(18px,14cqw,28px);aspect-ratio:1;border-radius:50%;background:var(--brass);color:var(--ink);display:grid;place-items:center;box-shadow:0 0 0 2px #fff}
 .knob{width:clamp(14px,1.3vw,20px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f6dc94,var(--brass) 55%,#8a6417);box-shadow:0 2px 4px rgba(0,0,0,.3)}
