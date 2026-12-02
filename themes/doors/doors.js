@@ -20,6 +20,21 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && prev.open) { prev.open = false; prev.querySelector('summary').focus(); } });
   }
 
+  // Easter egg: the 3rd seal flips and explains the three doors
+  var seal = document.querySelector('.seal');
+  var note = document.getElementById('seal-note');
+  if (seal && note) {
+    function setNote(open) {
+      seal.setAttribute('aria-expanded', String(open));
+      note.classList.toggle('on', open);
+      seal.classList.remove('on');
+      if (open) { void seal.offsetWidth; seal.classList.add('on'); }
+    }
+    seal.addEventListener('click', function (e) { e.stopPropagation(); setNote(seal.getAttribute('aria-expanded') !== 'true'); });
+    document.addEventListener('click', function (e) { if (note.classList.contains('on') && !note.contains(e.target)) setNote(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && note.classList.contains('on')) { setNote(false); seal.focus(); } });
+  }
+
   // Days left until the submission deadline (Jan 4, 2027 AoE = Jan 5, 12:00 UTC)
   var left = Math.ceil((Date.UTC(2027, 0, 5, 12) - Date.now()) / 864e5);
   document.querySelectorAll('[data-count]').forEach(function (el) {

@@ -138,10 +138,13 @@ def door(i, p, href):
 RING = ('<svg class="ring" viewBox="0 0 300 120" preserveAspectRatio="none" aria-hidden="true"><path d="M150 8 C60 4 6 30 8 62 C10 98 80 114 160 112 C240 110 294 90 292 56 C290 22 220 2 120 12" '
         'pathLength="1" style="--d:{d}s;animation-duration:.7s" vector-effect="non-scaling-stroke"/></svg>')
 
-SEAL = ('<span class="seal" aria-hidden="true"><svg viewBox="0 0 160 160" aria-hidden="true"><circle class="disc" cx="80" cy="80" r="77"/>'
+SEAL = ('<button class="seal" type="button" aria-expanded="false" aria-controls="seal-note" aria-label="Why three doors?"><svg viewBox="0 0 160 160" aria-hidden="true"><circle class="disc" cx="80" cy="80" r="77"/>'
         '<circle class="rim" cx="80" cy="80" r="77" stroke-width="2.4"/><circle class="rim" cx="80" cy="80" r="49" stroke-width="1.1"/>'
         '<path id="sealpath" d="M80 21a59 59 0 1 1-.01 0" fill="none"/><g class="spin"><text class="around"><textPath href="#sealpath" textLength="364" lengthAdjust="spacing">THIRD EDITION · DUBLIN · WEBCONF 2027 ·</textPath></text></g>'
-        '<text class="num" x="64" y="104" text-anchor="middle">3</text><text class="ord" x="81" y="80">rd</text></svg></span>')
+        '<text class="num" x="64" y="104" text-anchor="middle">3</text><text class="ord" x="81" y="80">rd</text></svg></button>'
+        '<div class="seal-note" id="seal-note" role="note"><b>Why three doors?</b>'
+        '<p>They are drawn after Dublin\u2019s Georgian doorways: brightly painted doors beneath fanlight windows, lining the city\u2019s eighteenth-century squares and terraces. The workshop meets in Dublin, so each door here opens onto one of its three themes.</p>'
+        '<i>See you in Dublin.</i></div>')
 
 
 def speaker(img, w, h, url, name, affil, status, bio, headtag='h3', extra=''):
