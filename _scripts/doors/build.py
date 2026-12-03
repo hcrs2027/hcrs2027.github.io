@@ -27,9 +27,26 @@ PAGES = [('index.html', 'Home'), ('cfp.html', 'CFP'), ('program.html', 'Program'
          ('papers.html', 'Accepted Papers'), ('committee.html', 'Committee')]
 
 
-def scribble(d=1.2):
-    return (f'<svg class="scribble" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true">'
-            f'<path d="M2 8 C40 3 90 4 130 6 C160 7 182 5 198 3" pathLength="1" style="--d:{d}s" vector-effect="non-scaling-stroke"/></svg>')
+COLORS = {'red': '#c9202b', 'yellow': '#f4b81a', 'blue': '#1b3f8f'}
+
+
+def door_svg(color, cls='doorway', frame='#dfe3df'):
+    """A small Georgian doorway: fanlight over a panelled door with a brass knob."""
+    c = COLORS[color]
+    return (f'<svg class="{cls}" viewBox="0 0 64 128" aria-hidden="true">'
+            f'<path d="M4 40a28 28 0 0 1 56 0z" fill="#c9d4dc" stroke="{frame}" stroke-width="4" stroke-linejoin="round"/>'
+            f'<path d="M32 40V14M32 40 14 22M32 40 50 22M32 40 7 32M32 40 57 32" stroke="#fff" stroke-width="1.6"/>'
+            f'<rect x="2" y="40" width="60" height="5" fill="{frame}"/>'
+            f'<rect x="6" y="45" width="52" height="77" fill="{c}" stroke="{frame}" stroke-width="4"/>'
+            f'<rect x="13" y="52" width="38" height="34" fill="none" stroke="rgba(0,0,0,.28)" stroke-width="1.4"/>'
+            f'<rect x="13" y="96" width="38" height="20" fill="none" stroke="rgba(0,0,0,.28)" stroke-width="1.4"/>'
+            f'<circle cx="49" cy="91" r="2.6" fill="#d9a63a"/>'
+            f'<rect x="0" y="122" width="64" height="6" fill="{frame}"/></svg>')
+
+
+FANLIGHT = ('<svg class="fanlight" viewBox="0 0 400 210" aria-hidden="true"><path d="M8 204a192 192 0 0 1 384 0z"/>'
+            '<path d="M200 204V22M200 204 64 68M200 204 336 68M200 204 22 130M200 204 378 130M140 204a60 60 0 0 1 120 0"/></svg>')
+
 
 
 def head(title, desc, current, body_class=''):
@@ -71,12 +88,11 @@ def head(title, desc, current, body_class=''):
 
 FOOT = f'''<footer class="foot">
   <div class="wrap">
-    <div class="stripe" aria-hidden="true"><i></i><i></i><i></i></div>
     <div class="grid">
       <div>
         <a class="brand" href="index.html">HCRS<span>@WebConf 2027</span></a>
         <p>A venue for discussing problems of human‑centered recommender systems.</p>
-        <p class="credit">Website by <a href="https://ch3nweilun.github.io/">Weilun Chen</a></p>
+        <p class="credit">Website by <a href="https://ch3nweilun.github.io/">Weilun Chen</a>, <a href="https://ofey.me/">Fei Sun</a>, and <a href="https://claude.com/claude-code">Claude Code</a></p>
       </div>
       <div class="contact">
         <h2>Contact &amp; Venue</h2>
@@ -138,6 +154,7 @@ def door(i, p, href):
       <span class="frame"><span class="inside" aria-hidden="true"><b>{p[5]}</b><span class="kw">{''.join(f'<span>{k}</span>' for k in p[6].split(' · '))}</span></span>
         <span class="leaf"><span class="panel"><span class="name">{name}</span><span class="sub">{SHORT[key]}</span></span><span class="rail"><span class="knob"></span></span><span class="panel low"><span class="slot"></span></span></span></span>
       <span class="step"></span>
+      <span class="cap" aria-hidden="true">{name}</span>
     </a>'''
 
 
@@ -225,7 +242,7 @@ home = head('HCRS@WebConf 2027 - The 3rd Workshop on Human-Centered Recommender 
 <section class="band white" id="overview" aria-labelledby="about-title">
   <div class="wrap">
     <div class="head about-head"><div><h2 id="about-title">About the workshop</h2><ul class="disc" aria-label="Disciplines"><li>Recommender systems</li><li>Information retrieval</li><li>Human–computer interaction</li><li>Responsible AI</li><li>Social computing</li></ul></div>
-    <p class="statement">In the generative AI era, recommendation is becoming an ongoing relationship among people, agents, and platforms, foregrounding <em>whose goals are served, who retains oversight, and who bears the consequences.</em></p></div>
+    <p class="statement">Rather than centering on agent architectures and system capabilities, the workshop foregrounds the human stakes of agent-mediated recommendation: <em>whose goals are served, who retains oversight, and who bears the consequences.</em></p></div>
     <div class="two">
       <div>
         <h3>Overview</h3>
@@ -233,7 +250,7 @@ home = head('HCRS@WebConf 2027 - The 3rd Workshop on Human-Centered Recommender 
       </div>
       <div id="objectives">
         <h3>Workshop Objectives</h3>
-        <p>This workshop encourages new theoretical frameworks, inter&shy;disciplinary approaches, and perspectives for human-centered recommender systems in the generative AI era. We advocate rigorous evaluation through user studies, simulation-based protocols, and off-policy metrics that move beyond engagement to capture satisfaction, trust, and long-term welfare. Participants will explore how large language models and autonomous agents can strengthen, rather than undermine, meaningful human control over recommendation. Rather than centering on agent architectures and system capabilities, the workshop foregrounds the human stakes of this transition: whose goals are served, who retains oversight, and who bears the conse&shy;quences.</p>
+        <p>This workshop encourages new theoretical frameworks, inter&shy;disciplinary approaches, and perspectives for human-centered recommender systems in the generative AI era. We advocate rigorous evaluation through user studies, simulation-based protocols, and off-policy metrics that move beyond engagement to capture satisfaction, trust, and long-term welfare. Participants will explore how large language models and autonomous agents can strengthen, rather than undermine, meaningful human control over recommendation.</p>
       </div>
     </div>
   </div>
@@ -285,11 +302,11 @@ home = head('HCRS@WebConf 2027 - The 3rd Workshop on Human-Centered Recommender 
 MINI = '<svg class="minidoors" viewBox="0 0 30 16" aria-hidden="true"><path fill="#c9202b" d="M0 16V5a4 4 0 0 1 8 0v11z"/><path fill="#f4b81a" d="M11 16V6a4 4 0 0 1 8 0v10z"/><path fill="#1b3f8f" d="M22 16V5a4 4 0 0 1 8 0v11z"/></svg>'
 
 
-def page_head(h1_html, deck):
+def page_head(h1_html, deck, ornament=''):
     return f'''<main id="main">
 <section class="page-head">
   <div class="wrap">
-    <div>{MINI}<h1>{h1_html}</h1><p class="deck">{deck}</p></div>
+    <div>{MINI}<h1>{h1_html}</h1><p class="deck">{deck}</p></div>{ornament}
   </div>
 </section>
 '''
@@ -299,9 +316,9 @@ def pmeta(*items):
     return '<dl class="pmeta">' + ''.join(f'<div><dt>{t}</dt><dd>{d}</dd></div>' for t, d in items) + '</dl>'
 
 # ------------------------------------------------------------------ cfp
-themes = '\n'.join(f'''      <section class="theme" aria-labelledby="t-{p[0]}"><h3 id="t-{p[0]}">{p[1]}<span>{p[2]}</span></h3><p>{p[3]}</p><ul>{''.join(f'<li>{t}</li>' for t in p[4])}</ul></section>''' for p in PILLARS)
+themes = '\n'.join(f'''      <section class="theme" aria-labelledby="t-{p[0]}">{door_svg(c)}<h3 id="t-{p[0]}">{p[1]}<span>{p[2]}</span></h3><p>{p[3]}</p><ul>{''.join(f'<li>{t}</li>' for t in p[4])}</ul></section>''' for p, c in zip(PILLARS, ('red', 'yellow', 'blue')))
 cfp = head('Call for Papers - HCRS@WebConf 2027', 'Call for papers for HCRS@WebConf 2027: agency, alignment, and long-term value in human-centered recommendation. Submissions due January 4, 2027 (AoE).', 'cfp.html') + page_head(
-    f'Call for <span class="mark">Papers{scribble()}</span>',
+    'Call for Papers',
     'Agency, alignment, and long-term value in human‑centered recommendation.') + f'''
 <div class="wrap doc">
   <article class="prose">
@@ -363,12 +380,12 @@ ROWS = [('14:00–14:10', 'Welcome', 'Opening Remarks', ''), ('14:10–14:40', '
         ('16:30–17:15', 'Poster', 'Poster Session', ''), ('17:15–17:30', 'Award', 'Best Paper Award &amp; Closing Remarks', '')]
 rows = '\n'.join(f'        <tr class="{c}"><td>{t}</td><td><span class="kind">{k}</span> {e}</td></tr>' for t, k, e, c in ROWS)
 program = head('Program - HCRS@WebConf 2027', 'Tentative afternoon program for HCRS@WebConf 2027: keynotes, oral paper sessions, a poster session, and the Best Paper Award.', 'program.html') + page_head(
-    f'Workshop <span class="mark">Program{scribble()}</span>',
+    'Workshop Program',
     'An afternoon of keynotes, oral presentations, posters, and scholarly exchange.') + f'''
 <div class="wrap doc single">
   <div class="prose">
     {pmeta(('Date', 'May 10 or 11, 2027<span>Specific day TBA</span>'), ('Time', 'Half-day afternoon<span>IST (UTC+1)</span>'))}
-    <p class="lead">The 3rd Workshop on Human-Centered Recommender Systems (HCRS@WebConf 2027) has been accepted as an in-person half-day afternoon workshop during <a href="{WWW}">The Web Conference 2027</a>, held May 10–14, 2027 in Dublin, Ireland. The workshop will take place on <strong>May 10 or 11, 2027</strong>; the specific day will be announced once the conference program is finalized.</p>
+    <p class="lead">HCRS is an in-person, half-day afternoon workshop at <a href="{WWW}">The Web Conference 2027</a> (May 10–14, Dublin, Ireland). The workshop will take place on <strong>May 10 or 11, 2027</strong>; the specific day will be announced once the conference program is finalized.</p>
     <p>The planned program features <strong>two keynote talks</strong>, <strong>two paper sessions</strong> (oral presentations), a <strong>poster session</strong>, and the <strong>Best Paper Award &amp; closing remarks</strong>. All times below are shown in <strong>Irish Standard Time (IST, UTC+1)</strong> and are tentative.</p>
     <h2 id="schedule">Program Schedule</h2>
     <table class="schedule">
@@ -392,7 +409,7 @@ program = head('Program - HCRS@WebConf 2027', 'Tentative afternoon program for H
 
 # ------------------------------------------------------------------ keynote
 keynote = head('Keynote Talks - HCRS@WebConf 2027', 'Keynote speakers at HCRS@WebConf 2027: Maarten de Rijke (tentative) and Yupeng Hou (confirmed).', 'keynote.html') + page_head(
-    f'Keynote <span class="mark">Talks{scribble()}</span>',
+    'Keynote Talks',
     'Perspectives from academia and industry on agency, alignment, and long-term value.') + f'''
 <div class="wrap doc single">
   <div class="prose">
@@ -411,13 +428,12 @@ keynote = head('Keynote Talks - HCRS@WebConf 2027', 'Keynote speakers at HCRS@We
 
 # ------------------------------------------------------------------ papers
 papers = head('Accepted Papers - HCRS@WebConf 2027', 'Accepted papers for HCRS@WebConf 2027 will be published following author notification on February 1, 2027.', 'papers.html') + page_head(
-    f'Accepted <span class="mark">Papers{scribble()}</span>',
-    'Research from the human‑centered recommendation community.') + f'''
+    'Accepted Papers',
+    'Research from the human‑centered recommendation community.', FANLIGHT) + f'''
 <div class="wrap doc single">
   <div class="prose">
     {pmeta(('Notification', 'February 1, 2027'), ('Submission deadline', 'January 4, 2027<span>AoE</span>'))}
-    <p class="lead">The 3rd Workshop on Human-Centered Recommender Systems (HCRS@WebConf 2027) has been accepted as an in-person half-day afternoon workshop during <a href="{WWW}">The Web Conference 2027</a> (May 10–14, 2027, Dublin, Ireland).</p>
-    <p>The list of accepted papers will be published on this page following the paper acceptance notification (February&nbsp;1,&nbsp;2027).</p>
+    <p class="lead">The list of accepted papers will be published on this page following the paper acceptance notification (February&nbsp;1,&nbsp;2027).</p>
   </div>
   <div class="split" style="margin-top:48px">
     <section class="empty" aria-labelledby="oral"><h2 id="oral" class="h2" style="font-size:1.6rem">Oral Presentations</h2><p>To be announced following author notification on February&nbsp;1,&nbsp;2027.</p></section>
@@ -433,7 +449,7 @@ papers = head('Accepted Papers - HCRS@WebConf 2027', 'Accepted papers for HCRS@W
 
 # ------------------------------------------------------------------ committee
 committee = head('Organizing Committee - HCRS@WebConf 2027', 'The organizing committee of HCRS@WebConf 2027.', 'committee.html') + page_head(
-    f'Organizing <span class="mark">Committee{scribble()}</span>',
+    'Organizing Committee',
     'The researchers and practitioners bringing HCRS@WebConf 2027 together.') + f'''
 <div class="wrap doc single">
   <ul class="people">
