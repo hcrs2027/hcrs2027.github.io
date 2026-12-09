@@ -261,7 +261,7 @@ home = head('HCRS@WebConf 2027 - The 3rd Workshop on Human-Centered Recommender 
     <div class="head lone"><h2 id="dates-title">Important dates</h2></div>
     <dl class="timeline">
       <div class="now"><dt>Paper submission deadline</dt><dd><b>January 4, 2027{RING.format(d=0.2)}</b><span>Anywhere on Earth (UTC−12)</span></dd></div>
-      <div><dt>Author notification</dt><dd>February 1, 2027<span>Double-blind review</span></dd></div>
+      <div><dt>Author notification</dt><dd>February 1, 2027<span>Single-blind review</span></dd></div>
       <div><dt>Camera-ready</dt><dd>February 16, 2027<span>Companion Proceedings</span></dd></div>
       <div><dt>Workshop day</dt><dd>May 10 or 11, 2027<span>Specific day TBA · Dublin</span></dd></div>
     </dl>
@@ -331,14 +331,13 @@ cfp = head('Call for Papers - HCRS@WebConf 2027', 'Call for papers for HCRS@WebC
 {themes}
 
     <h2 id="guidelines">Submission Guidelines</h2>
-    <p>We invite submissions of <strong>4–8 pages</strong>, with unlimited pages allowed for references, covering the topics above. The program committee will use <strong>double-blind review</strong>. Authors must anonymize their submissions by removing author names, affiliations, acknowledgments, and any other information that reveals their identity. Evaluation criteria are adapted to each contribution type, including relevance to the workshop, originality, soundness, clarity, and potential value to the human-centered recommendation community. Accepted submissions will be presented either as oral talks or posters during the workshop. A <strong>Best Paper Award</strong> will be presented.</p>
+    <p>We invite submissions of <strong>4–8 pages</strong>, with unlimited pages allowed for references, covering the topics above. Manuscripts will be reviewed by the program committee through a <strong>single-blind</strong> review process, meaning that authors’ names do not need to be anonymized. Evaluation criteria are adapted to each contribution type, including relevance to the workshop, originality, soundness, clarity, and potential value to the human-centered recommendation community. Accepted submissions will be presented either as oral talks or posters during the workshop. A <strong>Best Paper Award</strong> will be presented.</p>
     <h3>Publication Policy</h3>
     <p>Papers accepted by the workshop can be included in the <strong>Companion Proceedings of the Web Conference 2027</strong>, subject to meeting the camera-ready timeline. Workshop papers that have been previously published or are under review for another journal, conference or workshop should not be considered for publication but can be presented in a non-archival workshop.</p>
     <h3 id="format">Paper Format</h3>
     <p>All submissions must be in English and must adhere to the <a href="https://www.acm.org/publications/proceedings-template">ACM Web Conference 2027 template and format</a> (also <a href="https://www.overleaf.com/latex/templates/association-for-computing-machinery-acm-sig-proceedings-template/bmvfhcdnxfty">available in Overleaf</a>), with the following options:</p>
     <div class="code"><code>\\setcopyright{{none}}</code><button type="button" data-copy="\\setcopyright{{none}}">Copy</button></div>
     <ul class="dots">
-      <li>For LaTeX submissions, add <code>anonymous</code> to the <code>acmart</code> document class options.</li>
       <li>CCS class and keywords sections are optional.</li>
       <li>Papers must be between 4 and 8 pages, with unlimited pages allowed for references.</li>
     </ul>
@@ -365,7 +364,7 @@ cfp = head('Call for Papers - HCRS@WebConf 2027', 'Call for papers for HCRS@WebC
       <div><dt>Location</dt><dd>Dublin, Ireland</dd></div>
       <div><dt>Format</dt><dd>In-person · Afternoon</dd></div>
       <div><dt>Page Limit</dt><dd>4–8 pp. + refs</dd></div>
-      <div><dt>Review Mode</dt><dd>Double-blind</dd></div>
+      <div><dt>Review Mode</dt><dd>Single-blind</dd></div>
       <div><dt>Proceedings</dt><dd>WWW ’27 Companion</dd></div>
     </dl>
     <a class="btn" href="{OR}">Submit on OpenReview {ARR}</a>
