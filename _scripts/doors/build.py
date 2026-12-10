@@ -65,7 +65,7 @@ def head(title, desc, current, body_class=''):
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hcrs2027.github.io/{'' if current == 'index.html' else current}">
-<meta property="og:image" content="https://hcrs2027.github.io/img/hero-beckett-bridge-dusk-full.jpg">
+<meta property="og:image" content="https://hcrs2027.github.io/img/og-preview.jpg">
 <link rel="icon" href="favicon.ico" type="image/x-icon">
 <link rel="preload" href="fonts/NotoSans-Bold.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="{A}doors.css?v={ver('doors.css')}">
