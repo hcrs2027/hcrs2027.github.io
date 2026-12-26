@@ -17,7 +17,6 @@ def ver(name):
     with open(os.path.join(OUT, name), 'rb') as f:
         return hashlib.sha256(f.read()).hexdigest()[:8]
 OR = 'https://openreview.net/group?id=ACM.org/TheWebConf/2027/Workshop/HCRS'
-FORM = 'https://forms.gle/F37HzSX4QHWNZDPa6'
 WWW = 'https://www2027.thewebconf.org/'
 EXT = 'target="_blank" rel="noopener noreferrer"'
 ARR = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>'
@@ -288,13 +287,6 @@ home = head('HCRS@WebConf 2027 - The 3rd Workshop on Human-Centered Recommender 
     </ul>
   </div>
 </section>
-
-<section class="call" id="reviewers" aria-labelledby="rev-title">
-  <div class="wrap">
-    <div><h2 id="rev-title">Call for Reviewers</h2><p>Help shape HCRS@WebConf 2027 by contributing to the program review process.</p></div>
-    <a class="btn" href="{FORM}" {EXT}>Volunteer to Review {ARR}</a>
-  </div>
-</section>
 </main>
 ''' + FOOT
 
@@ -456,12 +448,6 @@ committee = head('Organizing Committee - HCRS@WebConf 2027', 'The organizing com
 {people()}
   </ul>
 </div>
-<section class="call" aria-labelledby="rev-title">
-  <div class="wrap">
-    <div><h2 id="rev-title">Call for Reviewers</h2><p>Interested in serving on the Program Committee? Volunteer to help review submissions for HCRS@WebConf 2027. Contact: <a class="inline-link" href="mailto:hc.recsys@gmail.com">hc.recsys@gmail.com</a></p></div>
-    <a class="btn" href="{FORM}" {EXT}>Volunteer to Review {ARR}</a>
-  </div>
-</section>
 </main>
 ''' + FOOT
 
