@@ -205,8 +205,8 @@ def people(tag='b'):
     return '\n'.join(f'''      <li class="person"><a href="{u}" {EXT}><img src="{A}img/{i}" alt="" width="76" height="76" loading="lazy" decoding="async"><span><b>{n}</b><span>{a}</span></span></a></li>''' for i, u, n, a in PEOPLE)
 
 
-DESC = ('The 3rd Workshop on Human-Centered Recommender Systems (HCRS@WebConf 2027), an accepted in-person half-day afternoon workshop on May 10-11, 2027 '
-        '(specific day TBA), at The Web Conference 2027 in Dublin, Ireland. Topics: agency, alignment, and long-term value.')
+DESC = ('The 3rd Workshop on Human-Centered Recommender Systems (HCRS@WebConf 2027), an accepted in-person half-day afternoon workshop on May 10, 2027, '
+        'at The Web Conference 2027 in Dublin, Ireland. Topics: agency, alignment, and long-term value.')
 
 # ------------------------------------------------------------------ home
 pillar_cards = '\n'.join(f'''      <article class="pillar" id="{p[0]}">
@@ -229,7 +229,7 @@ home = head('HCRS@WebConf 2027 - The 3rd Workshop on Human-Centered Recommender 
     </div>
     <dl class="facts">
       <div class="next"><dt>Papers due</dt><dd><b>January 11, 2027{RING.format(d=2.3)}</b><span><abbr title="Anywhere on Earth">AoE</abbr><i data-count></i></span></dd></div>
-      <div><dt>Workshop</dt><dd>May 10 or 11, 2027<span>Day TBA · half-day, in person</span></dd></div>
+      <div><dt>Workshop</dt><dd>May 10, 2027<span>Half-day, in person</span></dd></div>
       <div><dt>Venue</dt><dd>Dublin, Ireland<span><a href="{WWW}">The Web Conference 2027</a></span></dd></div>
     </dl>
   </div>
@@ -262,7 +262,7 @@ home = head('HCRS@WebConf 2027 - The 3rd Workshop on Human-Centered Recommender 
       <div class="now"><dt>Paper submission deadline</dt><dd><b>January 11, 2027{RING.format(d=0.2)}</b><span>Anywhere on Earth (UTC−12)</span></dd></div>
       <div><dt>Author notification</dt><dd>February 8, 2027<span>Single-blind review</span></dd></div>
       <div><dt>Camera-ready</dt><dd>February 16, 2027<span>Companion Proceedings</span></dd></div>
-      <div><dt>Workshop day</dt><dd>May 10 or 11, 2027<span>Specific day TBA · Dublin</span></dd></div>
+      <div><dt>Workshop day</dt><dd>May 10, 2027<span>Half-day · Dublin</span></dd></div>
     </dl>
     <p class="tz">Timezone: Anywhere On Earth (UTC−12) for paper deadlines; session times will be announced in IST (Irish Standard Time, UTC+1).</p>
     <p class="more-links"><a class="link" href="cfp.html#guidelines">Submission guidelines {RIGHT}</a><a class="link" href="program.html">Afternoon program {RIGHT}</a></p>
@@ -341,7 +341,7 @@ cfp = head('Call for Papers - HCRS@WebConf 2027', 'Call for papers for HCRS@WebC
       <li><b>January 11, 2027</b><span>Submission Deadline</span></li>
       <li><b>February 8, 2027</b><span>Paper Acceptance Notification</span></li>
       <li><b>February 16, 2027</b><span>Camera-Ready Submission</span></li>
-      <li><b>May 10–11, 2027</b><span>HCRS Workshop, Dublin, Ireland — the workshop will be held as an in-person half-day afternoon session on one of these dates (specific day TBA).</span></li>
+      <li><b>May 10, 2027</b><span>HCRS Workshop, Dublin, Ireland — in-person half-day afternoon session.</span></li>
     </ul>
     <p>Timezone: Anywhere On Earth (UTC−12) for paper deadlines; session times will be announced in IST (Irish Standard Time, UTC+1).</p>
     <p>We look forward to your contributions and to fostering discussions on creating ethical, user-friendly, and socially responsible recommender systems in the generative AI era.</p>
@@ -352,7 +352,7 @@ cfp = head('Call for Papers - HCRS@WebConf 2027', 'Call for papers for HCRS@WebC
       <div><dt>Submission</dt><dd>Jan 11, 2027 (AoE)</dd></div>
       <div><dt>Notification</dt><dd>Feb 8, 2027</dd></div>
       <div><dt>Camera-Ready</dt><dd>Feb 16, 2027</dd></div>
-      <div><dt>Workshop</dt><dd>May 10 or 11, 2027</dd></div>
+      <div><dt>Workshop</dt><dd>May 10, 2027</dd></div>
       <div><dt>Location</dt><dd>Dublin, Ireland</dd></div>
       <div><dt>Format</dt><dd>In-person · Afternoon</dd></div>
       <div><dt>Page Limit</dt><dd>4–8 pp. + refs</dd></div>
@@ -376,12 +376,12 @@ program = head('Program - HCRS@WebConf 2027', 'Tentative afternoon program for H
     'An afternoon of keynotes, oral presentations, posters, and scholarly exchange.') + f'''
 <div class="wrap doc single">
   <div class="prose">
-    {pmeta(('Date', 'May 10 or 11, 2027<span>Specific day TBA</span>'), ('Time', 'Half-day afternoon<span>IST (UTC+1)</span>'))}
-    <p class="lead">HCRS is an in-person, half-day afternoon workshop at <a href="{WWW}">The Web Conference 2027</a> (May 10–14, Dublin, Ireland). The workshop will take place on <strong>May 10 or 11, 2027</strong>; the specific day will be announced once the conference program is finalized.</p>
+    {pmeta(('Date', 'May 10, 2027<span>Day 1 · Dublin</span>'), ('Time', 'Half-day afternoon<span>IST (UTC+1)</span>'))}
+    <p class="lead">HCRS is an in-person, half-day afternoon workshop at <a href="{WWW}">The Web Conference 2027</a> (May 10–14, Dublin, Ireland). The workshop will take place on <strong>May 10, 2027</strong> (Day 1).</p>
     <p>The planned program features <strong>two keynote talks</strong>, <strong>two paper sessions</strong> (oral presentations), a <strong>poster session</strong>, and the <strong>Best Paper Award &amp; closing remarks</strong>. All times below are shown in <strong>Irish Standard Time (IST, UTC+1)</strong> and are tentative.</p>
     <h2 id="schedule">Program Schedule</h2>
     <table class="schedule">
-      <caption>Half-day afternoon workshop · May 10–11, 2027 (specific day TBA) · Dublin, Ireland · all times IST (UTC+1) · <span class="status tba">Tentative</span></caption>
+      <caption>Half-day afternoon workshop · May 10, 2027 · Dublin, Ireland · all times IST (UTC+1) · <span class="status tba">Tentative</span></caption>
       <thead><tr><th scope="col">Time (IST)</th><th scope="col">Event</th></tr></thead>
       <tbody>
 {rows}
@@ -389,7 +389,7 @@ program = head('Program - HCRS@WebConf 2027', 'Tentative afternoon program for H
     </table>
     <h2 id="notes">Notes</h2>
     <ul class="notes">
-      <li>The exact workshop date (May 10 or 11, 2027) and the final session times will be published here once the conference program is finalized.</li>
+      <li>The workshop is scheduled for <strong>May 10, 2027</strong>; final session times will be published here once the conference program is finalized.</li>
       <li>Accepted papers will be split between <strong>oral presentations</strong> in the two paper sessions and <strong>posters</strong> in the poster session. The oral / poster assignment and the per-talk duration will be announced together with the accepted paper list.</li>
       <li>Keynote speaker names, talk titles, and abstracts will appear on the <a href="keynote.html">Keynote</a> page as invitations are confirmed.</li>
       <li>The workshop is an <strong>in-person</strong> event, consistent with The Web Conference 2027 policy that workshops take place in person.</li>
