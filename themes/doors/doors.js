@@ -35,8 +35,8 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && note.classList.contains('on')) { setNote(false); seal.focus(); } });
   }
 
-  // Days left until the submission deadline (Jan 4, 2027 AoE = Jan 5, 12:00 UTC)
-  var left = Math.ceil((Date.UTC(2027, 0, 5, 12) - Date.now()) / 864e5);
+  // Days left until the submission deadline (Jan 11, 2027 AoE = Jan 12, 12:00 UTC)
+  var left = Math.ceil((Date.UTC(2027, 0, 12, 12) - Date.now()) / 864e5);
   document.querySelectorAll('[data-count]').forEach(function (el) {
     if (left > 0) el.textContent = ' · ' + left + (left === 1 ? ' day left' : ' days left');
   });

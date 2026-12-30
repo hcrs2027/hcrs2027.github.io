@@ -228,7 +228,7 @@ home = head('HCRS@WebConf 2027 - The 3rd Workshop on Human-Centered Recommender 
       <a class="link" href="cfp.html">Call for Papers</a>
     </div>
     <dl class="facts">
-      <div class="next"><dt>Papers due</dt><dd><b>January 4, 2027{RING.format(d=2.3)}</b><span><abbr title="Anywhere on Earth">AoE</abbr><i data-count></i></span></dd></div>
+      <div class="next"><dt>Papers due</dt><dd><b>January 11, 2027{RING.format(d=2.3)}</b><span><abbr title="Anywhere on Earth">AoE</abbr><i data-count></i></span></dd></div>
       <div><dt>Workshop</dt><dd>May 10 or 11, 2027<span>Day TBA · half-day, in person</span></dd></div>
       <div><dt>Venue</dt><dd>Dublin, Ireland<span><a href="{WWW}">The Web Conference 2027</a></span></dd></div>
     </dl>
@@ -259,8 +259,8 @@ home = head('HCRS@WebConf 2027 - The 3rd Workshop on Human-Centered Recommender 
   <div class="wrap">
     <div class="head lone"><h2 id="dates-title">Important dates</h2></div>
     <dl class="timeline">
-      <div class="now"><dt>Paper submission deadline</dt><dd><b>January 4, 2027{RING.format(d=0.2)}</b><span>Anywhere on Earth (UTC−12)</span></dd></div>
-      <div><dt>Author notification</dt><dd>February 1, 2027<span>Single-blind review</span></dd></div>
+      <div class="now"><dt>Paper submission deadline</dt><dd><b>January 11, 2027{RING.format(d=0.2)}</b><span>Anywhere on Earth (UTC−12)</span></dd></div>
+      <div><dt>Author notification</dt><dd>February 8, 2027<span>Single-blind review</span></dd></div>
       <div><dt>Camera-ready</dt><dd>February 16, 2027<span>Companion Proceedings</span></dd></div>
       <div><dt>Workshop day</dt><dd>May 10 or 11, 2027<span>Specific day TBA · Dublin</span></dd></div>
     </dl>
@@ -309,7 +309,7 @@ def pmeta(*items):
 
 # ------------------------------------------------------------------ cfp
 themes = '\n'.join(f'''      <section class="theme" aria-labelledby="t-{p[0]}">{door_svg(c)}<h3 id="t-{p[0]}">{p[1]}<span>{p[2]}</span></h3><p>{p[3]}</p><ul>{''.join(f'<li>{t}</li>' for t in p[4])}</ul></section>''' for p, c in zip(PILLARS, ('red', 'yellow', 'blue')))
-cfp = head('Call for Papers - HCRS@WebConf 2027', 'Call for papers for HCRS@WebConf 2027: agency, alignment, and long-term value in human-centered recommendation. Submissions due January 4, 2027 (AoE).', 'cfp.html') + page_head(
+cfp = head('Call for Papers - HCRS@WebConf 2027', 'Call for papers for HCRS@WebConf 2027: agency, alignment, and long-term value in human-centered recommendation. Submissions due January 11, 2027 (AoE).', 'cfp.html') + page_head(
     'Call for Papers',
     'Agency, alignment, and long-term value in human‑centered recommendation.') + f'''
 <div class="wrap doc">
@@ -338,8 +338,8 @@ cfp = head('Call for Papers - HCRS@WebConf 2027', 'Call for papers for HCRS@WebC
 
     <h2 id="dates">Important Dates</h2>
     <ul class="datelist">
-      <li><b>January 4, 2027</b><span>Submission Deadline</span></li>
-      <li><b>February 1, 2027</b><span>Paper Acceptance Notification</span></li>
+      <li><b>January 11, 2027</b><span>Submission Deadline</span></li>
+      <li><b>February 8, 2027</b><span>Paper Acceptance Notification</span></li>
       <li><b>February 16, 2027</b><span>Camera-Ready Submission</span></li>
       <li><b>May 10–11, 2027</b><span>HCRS Workshop, Dublin, Ireland — the workshop will be held as an in-person half-day afternoon session on one of these dates (specific day TBA).</span></li>
     </ul>
@@ -349,8 +349,8 @@ cfp = head('Call for Papers - HCRS@WebConf 2027', 'Call for papers for HCRS@WebC
   <aside class="side" aria-labelledby="qs-title">
     <h2 id="qs-title">Submission Quick Sheet</h2>
     <dl>
-      <div><dt>Submission</dt><dd>Jan 4, 2027 (AoE)</dd></div>
-      <div><dt>Notification</dt><dd>Feb 1, 2027</dd></div>
+      <div><dt>Submission</dt><dd>Jan 11, 2027 (AoE)</dd></div>
+      <div><dt>Notification</dt><dd>Feb 8, 2027</dd></div>
       <div><dt>Camera-Ready</dt><dd>Feb 16, 2027</dd></div>
       <div><dt>Workshop</dt><dd>May 10 or 11, 2027</dd></div>
       <div><dt>Location</dt><dd>Dublin, Ireland</dd></div>
@@ -419,17 +419,17 @@ keynote = head('Keynote Talks - HCRS@WebConf 2027', 'Keynote speakers at HCRS@We
 ''' + FOOT
 
 # ------------------------------------------------------------------ papers
-papers = head('Accepted Papers - HCRS@WebConf 2027', 'Accepted papers for HCRS@WebConf 2027 will be published following author notification on February 1, 2027.', 'papers.html') + page_head(
+papers = head('Accepted Papers - HCRS@WebConf 2027', 'Accepted papers for HCRS@WebConf 2027 will be published following author notification on February 8, 2027.', 'papers.html') + page_head(
     'Accepted Papers',
     'Research from the human‑centered recommendation community.', FANLIGHT) + f'''
 <div class="wrap doc single">
   <div class="prose">
-    {pmeta(('Notification', 'February 1, 2027'), ('Submission deadline', 'January 4, 2027<span>AoE</span>'))}
-    <p class="lead">The list of accepted papers will be published on this page following the paper acceptance notification (February&nbsp;1,&nbsp;2027).</p>
+    {pmeta(('Notification', 'February 8, 2027'), ('Submission deadline', 'January 11, 2027<span>AoE</span>'))}
+    <p class="lead">The list of accepted papers will be published on this page following the paper acceptance notification (February&nbsp;8,&nbsp;2027).</p>
   </div>
   <div class="split" style="margin-top:48px">
-    <section class="empty" aria-labelledby="oral"><h2 id="oral" class="h2" style="font-size:1.6rem">Oral Presentations</h2><p>To be announced following author notification on February&nbsp;1,&nbsp;2027.</p></section>
-    <section class="empty" aria-labelledby="poster"><h2 id="poster" class="h2" style="font-size:1.6rem">Poster Presentations</h2><p>To be announced following author notification on February&nbsp;1,&nbsp;2027.</p></section>
+    <section class="empty" aria-labelledby="oral"><h2 id="oral" class="h2" style="font-size:1.6rem">Oral Presentations</h2><p>To be announced following author notification on February&nbsp;8,&nbsp;2027.</p></section>
+    <section class="empty" aria-labelledby="poster"><h2 id="poster" class="h2" style="font-size:1.6rem">Poster Presentations</h2><p>To be announced following author notification on February&nbsp;8,&nbsp;2027.</p></section>
   </div>
   <div class="award">
     <p><b>Best Paper Award.</b> A Best Paper Award will be presented at the workshop.</p>
